@@ -1,0 +1,33 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+PROPOSED [label="PROPOSED",fillcolor="#F0F5FA"];
+AWAITING_APPROVAL [label="AWAITING_APPROVAL",fillcolor="#F0F5FA"];
+AUTHORIZED [label="AUTHORIZED",fillcolor="#F0F5FA"];
+DISPATCHING [label="DISPATCHING",fillcolor="#F0F5FA"];
+DENIED [label="DENIED",fillcolor="#F0F5FA"];
+REJECTED [label="REJECTED",fillcolor="#FFF0E5"];
+CANCELLED [label="CANCELLED",fillcolor="#F0F5FA"];
+EXPIRED [label="EXPIRED",fillcolor="#F0F5FA"];
+SUCCEEDED [label="SUCCEEDED",fillcolor="#F0F5FA"];
+FAILED [label="FAILED (known)",fillcolor="#FFF0E5"];
+UNKNOWN [label="UNKNOWN",fillcolor="#FFF0E5"];
+RECONCILIATION [label="RECONCILIATION",fillcolor="#F0F5FA"];
+PROPOSED -> AWAITING_APPROVAL [label="valid proposal"];
+PROPOSED -> DENIED [label="hard deny"];
+PROPOSED -> CANCELLED [label="cancel"];
+AWAITING_APPROVAL -> AUTHORIZED [label="valid exact approval"];
+AWAITING_APPROVAL -> REJECTED [label="human rejects"];
+AWAITING_APPROVAL -> EXPIRED [label="approval deadline"];
+AUTHORIZED -> EXPIRED [label="stale authorization"];
+AUTHORIZED -> CANCELLED [label="pause / revoke before\ndispatch"];
+AUTHORIZED -> DISPATCHING [label="consume permit +\npersist intent"];
+DISPATCHING -> SUCCEEDED [label="confirmed success"];
+DISPATCHING -> FAILED [label="confirmed failure"];
+DISPATCHING -> UNKNOWN [label="timeout / uncertain\ncrash"];
+UNKNOWN -> RECONCILIATION [label="lookup / human\ninspection"];
+RECONCILIATION -> SUCCEEDED [label="confirmed success"];
+RECONCILIATION -> FAILED [label="confirmed failure"];
+RECONCILIATION -> UNKNOWN [label="still uncertain"];
+}

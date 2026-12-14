@@ -2,7 +2,8 @@
   "version": "3.2",
   "normative_source": "docs/design-baseline.md",
   "complete_document": "HumanOS_Design_v3.2.md",
-  "precedence": "Sections 01–19 govern; diagrams and catalogs are descriptive",
+  "precedence": "Sections 01–19 normative prose and tables govern; diagrams and JSON are derived projections. On discrepancy stop and request review.",
+  "baseline_sha256": "e1945fec610952f61f29803600ee0a12362d1744b62689d987b45dda49ad251b",
   "counts": {
     "constitution": 10,
     "requirements": 20,
@@ -34,7 +35,8 @@
         "M06",
         "T06"
       ],
-      "source": "docs/architecture/V01.mmd"
+      "source": "docs/architecture/V01.mmd",
+      "render": "docs/architecture/V01.png"
     },
     {
       "id": "V02",
@@ -55,7 +57,8 @@
         "I13",
         "T23"
       ],
-      "source": "docs/architecture/V02.mmd"
+      "source": "docs/architecture/V02.mmd",
+      "render": "docs/architecture/V02.png"
     },
     {
       "id": "V03",
@@ -75,7 +78,8 @@
         "T06",
         "T29"
       ],
-      "source": "docs/architecture/V03.mmd"
+      "source": "docs/architecture/V03.mmd",
+      "render": "docs/architecture/V03.png"
     },
     {
       "id": "V04",
@@ -92,7 +96,8 @@
         "I05",
         "T11"
       ],
-      "source": "docs/architecture/V04.mmd"
+      "source": "docs/architecture/V04.mmd",
+      "render": "docs/architecture/V04.png"
     },
     {
       "id": "V05",
@@ -109,7 +114,8 @@
         "T02",
         "T31"
       ],
-      "source": "docs/architecture/V05.mmd"
+      "source": "docs/architecture/V05.mmd",
+      "render": "docs/architecture/V05.png"
     },
     {
       "id": "V06",
@@ -128,7 +134,8 @@
         "T07",
         "T09"
       ],
-      "source": "docs/architecture/V06.mmd"
+      "source": "docs/architecture/V06.mmd",
+      "render": "docs/architecture/V06.png"
     },
     {
       "id": "V07",
@@ -145,7 +152,8 @@
         "T08",
         "T12"
       ],
-      "source": "docs/architecture/V07.mmd"
+      "source": "docs/architecture/V07.mmd",
+      "render": "docs/architecture/V07.png"
     },
     {
       "id": "V08",
@@ -160,7 +168,8 @@
         "T13",
         "T29"
       ],
-      "source": "docs/architecture/V08.mmd"
+      "source": "docs/architecture/V08.mmd",
+      "render": "docs/architecture/V08.png"
     },
     {
       "id": "V09",
@@ -174,7 +183,8 @@
         "T27",
         "T30"
       ],
-      "source": "docs/architecture/V09.mmd"
+      "source": "docs/architecture/V09.mmd",
+      "render": "docs/architecture/V09.png"
     },
     {
       "id": "V10",
@@ -195,7 +205,8 @@
         "T26",
         "T27"
       ],
-      "source": "docs/architecture/V10.mmd"
+      "source": "docs/architecture/V10.mmd",
+      "render": "docs/architecture/V10.png"
     },
     {
       "id": "V11",
@@ -213,7 +224,8 @@
         "T10",
         "T21"
       ],
-      "source": "docs/architecture/V11.mmd"
+      "source": "docs/architecture/V11.mmd",
+      "render": "docs/architecture/V11.png"
     },
     {
       "id": "V12",
@@ -233,7 +245,8 @@
         "T10",
         "T11"
       ],
-      "source": "docs/architecture/V12.mmd"
+      "source": "docs/architecture/V12.mmd",
+      "render": "docs/architecture/V12.png"
     },
     {
       "id": "V13",
@@ -255,7 +268,8 @@
         "T16",
         "T18"
       ],
-      "source": "docs/architecture/V13.mmd"
+      "source": "docs/architecture/V13.mmd",
+      "render": "docs/architecture/V13.png"
     },
     {
       "id": "V14",
@@ -271,7 +285,8 @@
         "ADR-18",
         "T26"
       ],
-      "source": "docs/architecture/V14.mmd"
+      "source": "docs/architecture/V14.mmd",
+      "render": "docs/architecture/V14.png"
     },
     {
       "id": "V15",
@@ -285,7 +300,8 @@
         "ADR-14",
         "T22"
       ],
-      "source": "docs/architecture/V15.mmd"
+      "source": "docs/architecture/V15.mmd",
+      "render": "docs/architecture/V15.png"
     },
     {
       "id": "V16",
@@ -303,7 +319,8 @@
         "T22",
         "T33"
       ],
-      "source": "docs/architecture/V16.mmd"
+      "source": "docs/architecture/V16.mmd",
+      "render": "docs/architecture/V16.png"
     },
     {
       "id": "V17",
@@ -323,7 +340,8 @@
         "T29",
         "T34"
       ],
-      "source": "docs/architecture/V17.mmd"
+      "source": "docs/architecture/V17.mmd",
+      "render": "docs/architecture/V17.png"
     },
     {
       "id": "V18",
@@ -341,7 +359,41 @@
         "CR-04",
         "ADR-04"
       ],
-      "source": "docs/architecture/V18.mmd"
+      "source": "docs/architecture/V18.mmd",
+      "render": "docs/architecture/V18.png"
     }
+  ],
+  "generated_files": [
+    "HumanOS_Design_v3.2.md",
+    "docs/architecture/V01.mmd",
+    "docs/architecture/V02.mmd",
+    "docs/architecture/V03.mmd",
+    "docs/architecture/V04.mmd",
+    "docs/architecture/V05.mmd",
+    "docs/architecture/V06.mmd",
+    "docs/architecture/V07.mmd",
+    "docs/architecture/V08.mmd",
+    "docs/architecture/V09.mmd",
+    "docs/architecture/V10.mmd",
+    "docs/architecture/V11.mmd",
+    "docs/architecture/V12.mmd",
+    "docs/architecture/V13.mmd",
+    "docs/architecture/V14.mmd",
+    "docs/architecture/V15.mmd",
+    "docs/architecture/V16.mmd",
+    "docs/architecture/V17.mmd",
+    "docs/architecture/V18.mmd",
+    "specification/constitution.json",
+    "specification/criticisms.json",
+    "specification/decisions.json",
+    "specification/evolution-stages.json",
+    "specification/invariants.json",
+    "specification/protocol-contracts.json",
+    "specification/release-gates.json",
+    "specification/requirements.json",
+    "specification/research-horizons.json",
+    "specification/state-machines.json",
+    "specification/tests.json",
+    "specification/traceability.json"
   ]
 }

@@ -1,0 +1,22 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Human authority /\nconstitutional constraints",fillcolor="#E7F2ED"];
+P [label="Personal adaptation",fillcolor="#F0F5FA"];
+M [label="Machine intelligence\nimprovement",fillcolor="#F0F5FA"];
+I [label="Infrastructure evolution",fillcolor="#F0F5FA"];
+C [label="Collective learning (F07\nfuture)",fillcolor="#F0F5FA"];
+A [label="Portable artifact catalog",fillcolor="#F0F5FA"];
+R [label="Evidence-gated release",fillcolor="#F0F5FA"];
+H -> P [label="user control"];
+H -> M [label="review"];
+H -> I [label="review"];
+H -> C [label="explicit contribution\nconsent"];
+P -> A [label="authorized evidence\nonly"];
+M -> A [label="validated artifacts"];
+C -> A [label="quarantined\ncontributions"];
+A -> M [label="revalidation"];
+M -> R [label="candidate"];
+I -> R [label="candidate"];
+}

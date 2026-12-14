@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+W [label="Untrusted agent / parser\nworker",fillcolor="#F0F5FA"];
+K [label="Trusted typed IPC / kernel",fillcolor="#E7F2ED"];
+V [label="Vault and credential broker",fillcolor="#F0F5FA"];
+P [label="Approved provider",fillcolor="#F0F5FA"];
+C [label="Isolated candidate build",fillcolor="#F0F5FA"];
+O [label="Separately controlled test\noracle",fillcolor="#F0F5FA"];
+R [label="Human review / release\nsigning",fillcolor="#E7F2ED"];
+X [label="Client update verifier",fillcolor="#F0F5FA"];
+W -> K [label="typed request only"];
+K -> V [label="permitted operation"];
+V -> P [label="reviewed adapter /\nscoped access"];
+C -> O [label="candidate artifact"];
+O -> R [label="independent evidence"];
+R -> X [label="signed artifact"];
+X -> W [label="verified compatible\nupdate"];
+}

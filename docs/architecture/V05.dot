@@ -1,0 +1,23 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+S [label="Authorized source",fillcolor="#F0F5FA"];
+P [label="Isolated parse / provenance",fillcolor="#F0F5FA"];
+R [label="Versioned record / claim",fillcolor="#F0F5FA"];
+D [label="Derived search / summary",fillcolor="#F0F5FA"];
+Q [label="Authorized retrieval",fillcolor="#F0F5FA"];
+C [label="Human correction or\ndeletion",fillcolor="#F0F5FA"];
+I [label="Invalidate dependent\nartifacts",fillcolor="#F0F5FA"];
+T [label="Encrypted suppression\nmarker",fillcolor="#F0F5FA"];
+X [label="Old backup / recipient\nlimits",fillcolor="#F0F5FA"];
+S -> P [label="import"];
+P -> R [label="validate"];
+R -> D [label="derive with\nrestrictions"];
+D -> Q [label="scope check"];
+R -> C [label="inspect / correct /\ndelete"];
+C -> I [label="dependency walk"];
+I -> T [label="delete / suppress\nreimport"];
+I -> D [label="rebuild allowed\nderivatives"];
+T -> X [label="disclose residual\nlimits"];
+}

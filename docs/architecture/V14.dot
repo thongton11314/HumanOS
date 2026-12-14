@@ -1,0 +1,24 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+D [label="Draft public / licensed\nartifact",fillcolor="#F0F5FA"];
+P [label="Rights and privacy check",fillcolor="#F0F5FA"];
+C [label="Explicit publication\nconsent",fillcolor="#F0F5FA"];
+S [label="Signed package / registry",fillcolor="#F0F5FA"];
+Q [label="Remote quarantine",fillcolor="#FFF0E5"];
+V [label="Schema / size / license\nchecks",fillcolor="#F0F5FA"];
+E [label="Independent evidence +\nsandbox",fillcolor="#F0F5FA"];
+A [label="Optional local promotion",fillcolor="#F0F5FA"];
+R [label="Reject / retain correction\nnotice",fillcolor="#FFF0E5"];
+D -> P [label="review"];
+P -> C [label="eligible"];
+P -> R [label="fail"];
+C -> S [label="consented"];
+S -> Q [label="import"];
+Q -> V [label="validate"];
+V -> E [label="pass"];
+V -> R [label="fail"];
+E -> A [label="local E01–E08 gates"];
+E -> R [label="fail"];
+}

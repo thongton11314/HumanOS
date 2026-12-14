@@ -1,0 +1,24 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Human / trusted\nconfirmation",fillcolor="#E7F2ED"];
+K [label="Authority plane / kernel",fillcolor="#E7F2ED"];
+AI [label="Isolated intelligence\nworker",fillcolor="#F0F5FA"];
+D [label="Data plane / vault",fillcolor="#F0F5FA"];
+E [label="Egress guard",fillcolor="#F0F5FA"];
+B [label="Execution broker",fillcolor="#F0F5FA"];
+L [label="Approved model adapters",fillcolor="#F0F5FA"];
+S [label="External services",fillcolor="#F0F5FA"];
+N [label="Optional trust network",fillcolor="#F0F5FA"];
+U [label="Separate release authority",fillcolor="#F0F5FA"];
+H -> K [label="human control"];
+AI -> K [label="typed proposals"];
+K -> D [label="authorized read"];
+K -> E [label="disclosure decision"];
+E -> L [label="permitted context"];
+K -> B [label="valid permit"];
+B -> S [label="reviewed adapter"];
+D -> N [label="opt-in encrypted\nreplicas / proofs"];
+U -> AI [label="verified release"];
+}

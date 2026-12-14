@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+A [label="HCP-01 Archive / manifest",fillcolor="#F0F5FA"];
+I [label="HCP-02 Identity lineage",fillcolor="#F0F5FA"];
+M [label="HCP-03 Memory / provenance",fillcolor="#F0F5FA"];
+P [label="HCP-04 Authority templates",fillcolor="#F0F5FA"];
+T [label="HCP-05 Transport (future)",fillcolor="#F0F5FA"];
+E [label="HCP-06 Embodiment\n(research)",fillcolor="#F0F5FA"];
+R [label="Independent reader /\nimporter",fillcolor="#E7F2ED"];
+G [label="Fresh local grants",fillcolor="#F0F5FA"];
+I -> A [label="records"];
+M -> A [label="records"];
+P -> A [label="templates only"];
+A -> R [label="encrypted portable\narchive"];
+R -> G [label="explicit review only"];
+T -> A [label="future replication /\nsync"];
+E -> I [label="future session\nidentity"];
+}

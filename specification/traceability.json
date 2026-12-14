@@ -1,6 +1,6 @@
 {
   "version": "3.2",
-  "semantics": "Explicit references and reviewed retrieval links only; not proof of test coverage.",
+  "semantics": "Explicit references and reviewed retrieval links only; not proof of test coverage or normative new requirements.",
   "nodes": [
     {
       "id": "C01",

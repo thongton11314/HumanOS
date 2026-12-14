@@ -1,0 +1,25 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+PROPOSED [label="Proposed",fillcolor="#F0F5FA"];
+QUARANTINED [label="Quarantined",fillcolor="#FFF0E5"];
+TESTED [label="Tested",fillcolor="#F0F5FA"];
+REVIEWED [label="Reviewed",fillcolor="#F0F5FA"];
+ELIGIBLE [label="Eligible",fillcolor="#F0F5FA"];
+ACTIVE [label="Active",fillcolor="#F0F5FA"];
+STALE [label="Stale",fillcolor="#F0F5FA"];
+RETIRED [label="Retired",fillcolor="#F0F5FA"];
+REVOKED [label="Revoked",fillcolor="#F0F5FA"];
+REFUTED [label="Refuted",fillcolor="#FFF0E5"];
+PROPOSED -> QUARANTINED [label="digest / provenance"];
+QUARANTINED -> TESTED [label="sandbox + checks"];
+TESTED -> REVIEWED [label="independent evidence"];
+REVIEWED -> ELIGIBLE [label="meets criteria"];
+ELIGIBLE -> ACTIVE [label="E01–E08 promotion;\nfresh grants"];
+ACTIVE -> STALE [label="expiry / dependency\nchange"];
+ACTIVE -> RETIRED [label="simplification"];
+ACTIVE -> REVOKED [label="withdrawal / unsafe"];
+STALE -> QUARANTINED [label="revalidate"];
+TESTED -> REFUTED [label="negative evidence"];
+}

@@ -1,0 +1,21 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Human-defined purpose",fillcolor="#F0F5FA"];
+C [label="Constitution and safety\nconstraints",fillcolor="#F0F5FA"];
+T [label="Task-local objective",fillcolor="#F0F5FA"];
+P [label="Explicit policy / grants",fillcolor="#F0F5FA"];
+A [label="AI proposal",fillcolor="#F0F5FA"];
+K [label="Deterministic kernel",fillcolor="#E7F2ED"];
+D [label="Deny / ask / manual mode",fillcolor="#FFF0E5"];
+Y [label="Authorized bounded action",fillcolor="#F0F5FA"];
+H -> T [label="sets / revises"];
+H -> P [label="trusted control"];
+C -> K [label="hard constraints"];
+T -> A [label="task context"];
+A -> K [label="untrusted proposal"];
+P -> K [label="check authority"];
+K -> D [label="missing / prohibited"];
+K -> Y [label="all gates satisfied"];
+}

@@ -1,0 +1,22 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Human chooses independent\nmodes",fillcolor="#F0F5FA"];
+V [label="Local authoritative vault",fillcolor="#F0F5FA"];
+R [label="Encrypted replica endpoints\n(F01)",fillcolor="#F0F5FA"];
+P [label="Opaque receipt commitment\n(F04)",fillcolor="#F0F5FA"];
+I [label="Optional ICP anchor",fillcolor="#F0F5FA"];
+C [label="Online coordinator / fenced\nlease (F02)",fillcolor="#F0F5FA"];
+B [label="Cooperating exclusive\ncredential gateway",fillcolor="#F0F5FA"];
+S [label="Third-party service",fillcolor="#F0F5FA"];
+O [label="Offline manual read",fillcolor="#F0F5FA"];
+H -> V [label="local foundation"];
+H -> C [label="separate opt-in"];
+V -> R [label="opt-in ciphertext"];
+V -> P [label="salted checkpoint"];
+P -> I [label="optional verify"];
+C -> B [label="current lease required"];
+B -> S [label="scoped provider call"];
+V -> O [label="network unavailable"];
+}
