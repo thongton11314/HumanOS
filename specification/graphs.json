@@ -408,7 +408,7 @@
       ],
       "description": "Correction and deletion invalidate governed derivatives. Old backups and independent recipients are outside guaranteed erasure.",
       "direction": "TD",
-      "kind": "state",
+      "kind": "flow",
       "nodes": [
         {
           "id": "S",
