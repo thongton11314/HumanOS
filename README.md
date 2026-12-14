@@ -19,6 +19,19 @@ Documentation revision of v3.1, preserving its normative engineering decisions a
 
 The Word reading edition is supplied separately and is a release snapshot, not an authoring source. Update it when publishing a new documentation release.
 
+## Code (G0/G1, Rust workspace)
+
+Early G0/G1 code using synthetic data only. Review is non-independent (ADR-25). Licensed under MIT OR Apache-2.0 (ADR-21).
+
+| Path | What it is |
+|---|---|
+| `crates/hcp-protocol` | B01: HCP schemas (archive, identity, memory, authority), RFC 8785 canonical digest, action envelope, job state machine, invariants as tests |
+| `crates/hcp-deploy` | Swappable deployment backends (ADR-22): local now; cloud (F01) and ICP (F04) stubs behind features |
+| `experiments/g0-crypto-restore` | G0 spike: key hierarchy, encrypted export, quarantined restore ([results](docs/g0/crypto-restore-spike.md)) |
+| `docs/adr/` | ADR-21+ decisions (license, deployment variants, Windows first, models, solo review) |
+
+Run `cargo test --workspace --all-features`. CI runs fmt, clippy and tests on Windows and Linux.
+
 ## Validate or update
 
 From this directory with Python 3.9+:

@@ -1,0 +1,26 @@
+[package]
+name = "hcp-deploy"
+description = "Swappable deployment backends: local-first now, cloud and blockchain (ICP) later"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+default = []
+# Placeholders only. Enabling them compiles the adapters, which refuse every
+# call until their G4 gates (F01 replication, F04 ICP pilot) are passed.
+cloud = []
+icp = []
+
+[dependencies]
+hcp-protocol = { path = "../hcp-protocol" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
