@@ -1,0 +1,507 @@
+{
+  "version": "3.2",
+  "status": "Descriptive transition projections; normative prose prevails",
+  "machines": [
+    {
+      "id": "V05",
+      "title": "Personal memory lifecycle",
+      "sections": [
+        "06",
+        "09"
+      ],
+      "refs": [
+        "M02",
+        "M11",
+        "I03",
+        "I07",
+        "T02",
+        "T31"
+      ],
+      "description": "Correction and deletion invalidate governed derivatives. Old backups and independent recipients are outside guaranteed erasure.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "S",
+          "label": "Authorized source"
+        },
+        {
+          "id": "P",
+          "label": "Isolated parse / provenance"
+        },
+        {
+          "id": "R",
+          "label": "Versioned record / claim"
+        },
+        {
+          "id": "D",
+          "label": "Derived search / summary"
+        },
+        {
+          "id": "Q",
+          "label": "Authorized retrieval"
+        },
+        {
+          "id": "C",
+          "label": "Human correction or deletion"
+        },
+        {
+          "id": "I",
+          "label": "Invalidate dependent artifacts"
+        },
+        {
+          "id": "T",
+          "label": "Encrypted suppression marker"
+        },
+        {
+          "id": "X",
+          "label": "Old backup / recipient limits"
+        }
+      ],
+      "edges": [
+        {
+          "source": "S",
+          "label": "import",
+          "target": "P"
+        },
+        {
+          "source": "P",
+          "label": "validate",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "derive with restrictions",
+          "target": "D"
+        },
+        {
+          "source": "D",
+          "label": "scope check",
+          "target": "Q"
+        },
+        {
+          "source": "R",
+          "label": "inspect / correct / delete",
+          "target": "C"
+        },
+        {
+          "source": "C",
+          "label": "dependency walk",
+          "target": "I"
+        },
+        {
+          "source": "I",
+          "label": "delete / suppress reimport",
+          "target": "T"
+        },
+        {
+          "source": "I",
+          "label": "rebuild allowed derivatives",
+          "target": "D"
+        },
+        {
+          "source": "T",
+          "label": "disclose residual limits",
+          "target": "X"
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "title": "External execution and reconciliation",
+      "sections": [
+        "08",
+        "09"
+      ],
+      "refs": [
+        "M07",
+        "M08",
+        "I05",
+        "I06",
+        "T08",
+        "T12"
+      ],
+      "description": "State projection for external writes. UNKNOWN is durable; no blind retry. A new attempt requires proof of non-execution or tested idempotency plus fresh authorization. Restored intents never execute.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "PROPOSED",
+          "label": "PROPOSED"
+        },
+        {
+          "id": "AWAITING_APPROVAL",
+          "label": "AWAITING_APPROVAL"
+        },
+        {
+          "id": "AUTHORIZED",
+          "label": "AUTHORIZED"
+        },
+        {
+          "id": "DISPATCHING",
+          "label": "DISPATCHING"
+        },
+        {
+          "id": "DENIED",
+          "label": "DENIED"
+        },
+        {
+          "id": "REJECTED",
+          "label": "REJECTED"
+        },
+        {
+          "id": "CANCELLED",
+          "label": "CANCELLED"
+        },
+        {
+          "id": "EXPIRED",
+          "label": "EXPIRED"
+        },
+        {
+          "id": "SUCCEEDED",
+          "label": "SUCCEEDED"
+        },
+        {
+          "id": "FAILED",
+          "label": "FAILED (known)"
+        },
+        {
+          "id": "UNKNOWN",
+          "label": "UNKNOWN"
+        },
+        {
+          "id": "RECONCILIATION",
+          "label": "RECONCILIATION"
+        }
+      ],
+      "edges": [
+        {
+          "source": "PROPOSED",
+          "label": "valid proposal",
+          "target": "AWAITING_APPROVAL"
+        },
+        {
+          "source": "PROPOSED",
+          "label": "hard deny",
+          "target": "DENIED"
+        },
+        {
+          "source": "PROPOSED",
+          "label": "cancel",
+          "target": "CANCELLED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "valid exact approval",
+          "target": "AUTHORIZED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "human rejects",
+          "target": "REJECTED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "approval deadline",
+          "target": "EXPIRED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "stale authorization",
+          "target": "EXPIRED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "pause / revoke before dispatch",
+          "target": "CANCELLED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "consume permit + persist intent",
+          "target": "DISPATCHING"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "confirmed success",
+          "target": "SUCCEEDED"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "confirmed failure",
+          "target": "FAILED"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "timeout / uncertain crash",
+          "target": "UNKNOWN"
+        },
+        {
+          "source": "UNKNOWN",
+          "label": "lookup / human inspection",
+          "target": "RECONCILIATION"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "confirmed success",
+          "target": "SUCCEEDED"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "confirmed failure",
+          "target": "FAILED"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "still uncertain",
+          "target": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "V08",
+      "title": "Governed AI Evolution Engine",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "M12",
+        "I04",
+        "I15",
+        "T13",
+        "T29"
+      ],
+      "description": "Stages E01–E08 govern promotion; failure or unknown evidence blocks release. Rollback never restores revoked authority or deleted data.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "E01",
+          "label": "E01 Observe"
+        },
+        {
+          "id": "E02",
+          "label": "E02 Hypothesize"
+        },
+        {
+          "id": "E03",
+          "label": "E03 Build isolated candidate"
+        },
+        {
+          "id": "E04",
+          "label": "E04 Evaluate independent tests"
+        },
+        {
+          "id": "E05",
+          "label": "E05 Human review"
+        },
+        {
+          "id": "E06",
+          "label": "E06 Shadow / stage"
+        },
+        {
+          "id": "E07",
+          "label": "E07 Promote verified signed artifact"
+        },
+        {
+          "id": "E08",
+          "label": "E08 Monitor / revert"
+        },
+        {
+          "id": "BLOCKED",
+          "label": "Blocked / record evidence"
+        },
+        {
+          "id": "SAFE",
+          "label": "Disable / compatible rollback / forward fix"
+        }
+      ],
+      "edges": [
+        {
+          "source": "E01",
+          "label": "hypothesis",
+          "target": "E02"
+        },
+        {
+          "source": "E02",
+          "label": "bounded experiment",
+          "target": "E03"
+        },
+        {
+          "source": "E03",
+          "label": "artifact digest",
+          "target": "E04"
+        },
+        {
+          "source": "E04",
+          "label": "all test gates pass",
+          "target": "E05"
+        },
+        {
+          "source": "E04",
+          "label": "fail / unknown",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E05",
+          "label": "human approval",
+          "target": "E06"
+        },
+        {
+          "source": "E05",
+          "label": "reject / absent",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E06",
+          "label": "stage + release gates pass",
+          "target": "E07"
+        },
+        {
+          "source": "E06",
+          "label": "regression",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E07",
+          "label": "verified client acceptance",
+          "target": "E08"
+        },
+        {
+          "source": "E07",
+          "label": "verification / acceptance fails",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E08",
+          "label": "regression / withdrawal",
+          "target": "SAFE"
+        },
+        {
+          "source": "E08",
+          "label": "authorized observations",
+          "target": "E01"
+        },
+        {
+          "source": "SAFE",
+          "label": "new proposal",
+          "target": "E01"
+        },
+        {
+          "source": "BLOCKED",
+          "label": "record and revise",
+          "target": "E01"
+        }
+      ]
+    },
+    {
+      "id": "V09",
+      "title": "Machine Intelligence Inheritance",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "I14",
+        "ADR-16",
+        "T27",
+        "T30"
+      ],
+      "description": "Knowledge artifacts remain model-independent and must be revalidated on a new environment. Eligibility is not execution authority. A candidate can be refuted or returned to quarantine at any stage; only representative paths are drawn.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "PROPOSED",
+          "label": "Proposed"
+        },
+        {
+          "id": "QUARANTINED",
+          "label": "Quarantined"
+        },
+        {
+          "id": "TESTED",
+          "label": "Tested"
+        },
+        {
+          "id": "REVIEWED",
+          "label": "Reviewed"
+        },
+        {
+          "id": "ELIGIBLE",
+          "label": "Eligible"
+        },
+        {
+          "id": "ACTIVE",
+          "label": "Active"
+        },
+        {
+          "id": "STALE",
+          "label": "Stale"
+        },
+        {
+          "id": "RETIRED",
+          "label": "Retired"
+        },
+        {
+          "id": "REVOKED",
+          "label": "Revoked"
+        },
+        {
+          "id": "REFUTED",
+          "label": "Refuted"
+        }
+      ],
+      "edges": [
+        {
+          "source": "PROPOSED",
+          "label": "digest / provenance",
+          "target": "QUARANTINED"
+        },
+        {
+          "source": "QUARANTINED",
+          "label": "sandbox + checks",
+          "target": "TESTED"
+        },
+        {
+          "source": "TESTED",
+          "label": "independent evidence",
+          "target": "REVIEWED"
+        },
+        {
+          "source": "REVIEWED",
+          "label": "meets criteria",
+          "target": "ELIGIBLE"
+        },
+        {
+          "source": "ELIGIBLE",
+          "label": "E01–E08 promotion; fresh grants",
+          "target": "ACTIVE"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "expiry / dependency change",
+          "target": "STALE"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "simplification",
+          "target": "RETIRED"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "withdrawal / unsafe",
+          "target": "REVOKED"
+        },
+        {
+          "source": "STALE",
+          "label": "revalidate",
+          "target": "QUARANTINED"
+        },
+        {
+          "source": "TESTED",
+          "label": "negative evidence",
+          "target": "REFUTED"
+        }
+      ]
+    }
+  ]
+}

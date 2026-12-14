@@ -1,0 +1,17 @@
+flowchart TD
+    H["Human-defined purpose"]
+    C["Constitution and safety constraints"]
+    T["Task-local objective"]
+    P["Explicit policy / grants"]
+    A["AI proposal"]
+    K["Deterministic kernel"]
+    D["Deny / ask / manual mode"]
+    Y["Authorized bounded action"]
+    H -->|"sets / revises"| T
+    H -->|"trusted control"| P
+    C -->|"hard constraints"| K
+    T -->|"task context"| A
+    A -->|"untrusted proposal"| K
+    P -->|"check authority"| K
+    K -->|"missing / prohibited"| D
+    K -->|"all gates satisfied"| Y

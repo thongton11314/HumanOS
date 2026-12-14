@@ -1,0 +1,14 @@
+flowchart TD
+    H["Human / assistive interface"]
+    K["Digital authorization"]
+    G["Isolated command gateway"]
+    S["Independent local safety controller"]
+    E["Environmental / operational limits"]
+    M["Actuator"]
+    X["Device-specific safe state"]
+    H -->|"intent"| K
+    K -->|"valid bounded command"| G
+    G -->|"freshness / sequence"| S
+    E -->|"safety inputs"| S
+    S -->|"all checks pass"| M
+    S -->|"unsafe / stale / lost control"| X

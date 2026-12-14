@@ -1,0 +1,83 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "H0",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H0: biological choice",
+        "Useful manual access without augmentation",
+        "Accessible, offline and exit usability tests"
+      ],
+      "references": []
+    },
+    {
+      "id": "H1",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H1: informational continuity",
+        "Portable encrypted memory and identity records",
+        "Independent restore and semantic round-trip tests"
+      ],
+      "references": []
+    },
+    {
+      "id": "H2",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H2: cognitive augmentation",
+        "Better task outcomes with human-governed AI",
+        "Controlled comparisons with existing tools; measured errors"
+      ],
+      "references": []
+    },
+    {
+      "id": "H3",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H3: multi-embodiment",
+        "One person interacts through multiple interfaces",
+        "Simulation, then device-specific safety validation"
+      ],
+      "references": []
+    },
+    {
+      "id": "H4",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H4: neural integration",
+        "Authorized assistive interface to nervous system",
+        "Independent ethics, clinical and regulatory gates"
+      ],
+      "references": []
+    },
+    {
+      "id": "H5",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H5: functional representation",
+        "Labeled simulation of selected human attributes",
+        "Provenance, accuracy, consent and impersonation tests"
+      ],
+      "references": []
+    },
+    {
+      "id": "H6",
+      "section": "02",
+      "heading": "",
+      "cells": [
+        "H6: phenomenal continuity",
+        "Hypothesis of subjective experience across substrates",
+        "Unresolved science; no current acceptance test or product commitment"
+      ],
+      "references": []
+    }
+  ]
+}

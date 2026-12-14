@@ -1,0 +1,26 @@
+flowchart TD
+    E01["E01 Observe"]
+    E02["E02 Hypothesize"]
+    E03["E03 Build isolated candidate"]
+    E04["E04 Evaluate independent tests"]
+    E05["E05 Human review"]
+    E06["E06 Shadow / stage"]
+    E07["E07 Promote verified signed artifact"]
+    E08["E08 Monitor / revert"]
+    BLOCKED["Blocked / record evidence"]
+    SAFE["Disable / compatible rollback / forward fix"]
+    E01 -->|"hypothesis"| E02
+    E02 -->|"bounded experiment"| E03
+    E03 -->|"artifact digest"| E04
+    E04 -->|"all test gates pass"| E05
+    E04 -->|"fail / unknown"| BLOCKED
+    E05 -->|"human approval"| E06
+    E05 -->|"reject / absent"| BLOCKED
+    E06 -->|"stage + release gates pass"| E07
+    E06 -->|"regression"| BLOCKED
+    E07 -->|"verified client acceptance"| E08
+    E07 -->|"verification / acceptance fails"| BLOCKED
+    E08 -->|"regression / withdrawal"| SAFE
+    E08 -->|"authorized observations"| E01
+    SAFE -->|"new proposal"| E01
+    BLOCKED -->|"record and revise"| E01

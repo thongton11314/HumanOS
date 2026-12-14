@@ -1,0 +1,20 @@
+flowchart TD
+    D["Draft public / licensed artifact"]
+    P["Rights and privacy check"]
+    C["Explicit publication consent"]
+    S["Signed package / registry"]
+    Q["Remote quarantine"]
+    V["Schema / size / license checks"]
+    E["Independent evidence + sandbox"]
+    A["Optional local promotion"]
+    R["Reject / retain correction notice"]
+    D -->|"review"| P
+    P -->|"eligible"| C
+    P -->|"fail"| R
+    C -->|"consented"| S
+    S -->|"import"| Q
+    Q -->|"validate"| V
+    V -->|"pass"| E
+    V -->|"fail"| R
+    E -->|"local E01–E08 gates"| A
+    E -->|"fail"| R

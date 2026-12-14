@@ -1,0 +1,347 @@
+{
+  "version": "3.2",
+  "normative_source": "docs/design-baseline.md",
+  "complete_document": "HumanOS_Design_v3.2.md",
+  "precedence": "Sections 01–19 govern; diagrams and catalogs are descriptive",
+  "counts": {
+    "constitution": 10,
+    "requirements": 20,
+    "tests": 34,
+    "invariants": 16,
+    "decisions": 20,
+    "criticisms": 28,
+    "release-gates": 6,
+    "protocol-contracts": 6,
+    "evolution-stages": 8,
+    "research-horizons": 7
+  },
+  "diagrams": [
+    {
+      "id": "V01",
+      "title": "System architecture",
+      "sections": [
+        "04",
+        "07",
+        "10",
+        "12"
+      ],
+      "refs": [
+        "ADR-04",
+        "ADR-08",
+        "ADR-11",
+        "I01",
+        "I02",
+        "M06",
+        "T06"
+      ],
+      "source": "docs/architecture/V01.mmd"
+    },
+    {
+      "id": "V02",
+      "title": "Constitutional governance",
+      "sections": [
+        "01",
+        "02",
+        "07",
+        "10"
+      ],
+      "refs": [
+        "C01",
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "I03",
+        "I13",
+        "T23"
+      ],
+      "source": "docs/architecture/V02.mmd"
+    },
+    {
+      "id": "V03",
+      "title": "Trust boundaries and release isolation",
+      "sections": [
+        "04",
+        "10",
+        "13",
+        "16"
+      ],
+      "refs": [
+        "I01",
+        "I04",
+        "I15",
+        "ADR-11",
+        "ADR-17",
+        "T06",
+        "T29"
+      ],
+      "source": "docs/architecture/V03.mmd"
+    },
+    {
+      "id": "V04",
+      "title": "Identity and key hierarchy",
+      "sections": [
+        "05",
+        "09",
+        "11"
+      ],
+      "refs": [
+        "C02",
+        "ADR-02",
+        "ADR-03",
+        "I05",
+        "T11"
+      ],
+      "source": "docs/architecture/V04.mmd"
+    },
+    {
+      "id": "V05",
+      "title": "Personal memory lifecycle",
+      "sections": [
+        "06",
+        "09"
+      ],
+      "refs": [
+        "M02",
+        "M11",
+        "I03",
+        "I07",
+        "T02",
+        "T31"
+      ],
+      "source": "docs/architecture/V05.mmd"
+    },
+    {
+      "id": "V06",
+      "title": "Agent authorization and exact approval",
+      "sections": [
+        "06",
+        "07",
+        "08"
+      ],
+      "refs": [
+        "M06",
+        "M07",
+        "I01",
+        "I02",
+        "T06",
+        "T07",
+        "T09"
+      ],
+      "source": "docs/architecture/V06.mmd"
+    },
+    {
+      "id": "V07",
+      "title": "External execution and reconciliation",
+      "sections": [
+        "08",
+        "09"
+      ],
+      "refs": [
+        "M07",
+        "M08",
+        "I05",
+        "I06",
+        "T08",
+        "T12"
+      ],
+      "source": "docs/architecture/V07.mmd"
+    },
+    {
+      "id": "V08",
+      "title": "Governed AI Evolution Engine",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "M12",
+        "I04",
+        "I15",
+        "T13",
+        "T29"
+      ],
+      "source": "docs/architecture/V08.mmd"
+    },
+    {
+      "id": "V09",
+      "title": "Machine Intelligence Inheritance",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "I14",
+        "ADR-16",
+        "T27",
+        "T30"
+      ],
+      "source": "docs/architecture/V09.mmd"
+    },
+    {
+      "id": "V10",
+      "title": "Four evolutionary loops",
+      "sections": [
+        "02",
+        "10",
+        "12"
+      ],
+      "refs": [
+        "I03",
+        "I13",
+        "I14",
+        "I16",
+        "ADR-16",
+        "ADR-18",
+        "T23",
+        "T26",
+        "T27"
+      ],
+      "source": "docs/architecture/V10.mmd"
+    },
+    {
+      "id": "V11",
+      "title": "Human Continuity Protocol contracts",
+      "sections": [
+        "05",
+        "06",
+        "11"
+      ],
+      "refs": [
+        "M10",
+        "M13",
+        "F05",
+        "I12",
+        "T10",
+        "T21"
+      ],
+      "source": "docs/architecture/V11.mmd"
+    },
+    {
+      "id": "V12",
+      "title": "Backup, restore and disaster recovery",
+      "sections": [
+        "05",
+        "06",
+        "09",
+        "11"
+      ],
+      "refs": [
+        "M10",
+        "M11",
+        "M13",
+        "I05",
+        "I07",
+        "T10",
+        "T11"
+      ],
+      "source": "docs/architecture/V12.mmd"
+    },
+    {
+      "id": "V13",
+      "title": "Decentralized infrastructure boundaries",
+      "sections": [
+        "09",
+        "12"
+      ],
+      "refs": [
+        "F01",
+        "F02",
+        "F04",
+        "I08",
+        "I09",
+        "I12",
+        "ADR-08",
+        "ADR-09",
+        "T15",
+        "T16",
+        "T18"
+      ],
+      "source": "docs/architecture/V13.mmd"
+    },
+    {
+      "id": "V14",
+      "title": "Voluntary collective intelligence exchange",
+      "sections": [
+        "10",
+        "12"
+      ],
+      "refs": [
+        "F07",
+        "I14",
+        "I16",
+        "ADR-18",
+        "T26"
+      ],
+      "source": "docs/architecture/V14.mmd"
+    },
+    {
+      "id": "V15",
+      "title": "Robotic embodiment and independent safety",
+      "sections": [
+        "14"
+      ],
+      "refs": [
+        "F06",
+        "I11",
+        "ADR-14",
+        "T22"
+      ],
+      "source": "docs/architecture/V15.mmd"
+    },
+    {
+      "id": "V16",
+      "title": "Human-machine research horizons",
+      "sections": [
+        "02",
+        "14"
+      ],
+      "refs": [
+        "C01",
+        "C05",
+        "C07",
+        "C10",
+        "I10",
+        "T22",
+        "T33"
+      ],
+      "source": "docs/architecture/V16.mmd"
+    },
+    {
+      "id": "V17",
+      "title": "Development release gates",
+      "sections": [
+        "17",
+        "18"
+      ],
+      "refs": [
+        "M01",
+        "M06",
+        "M10",
+        "F01",
+        "F05",
+        "F06",
+        "F07",
+        "T29",
+        "T34"
+      ],
+      "source": "docs/architecture/V17.mmd"
+    },
+    {
+      "id": "V18",
+      "title": "Requirements and test traceability",
+      "sections": [
+        "17",
+        "19",
+        "20"
+      ],
+      "refs": [
+        "C08",
+        "M06",
+        "I01",
+        "T06",
+        "CR-04",
+        "ADR-04"
+      ],
+      "source": "docs/architecture/V18.mmd"
+    }
+  ]
+}

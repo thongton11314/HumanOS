@@ -1,0 +1,16 @@
+flowchart TD
+    C["C08 Self-determination"]
+    M["M06 Kernel-mediated operations"]
+    I["I01 No model-originated authority"]
+    A["ADR-04 Deterministic kernel"]
+    R["CR-04 Runtime isolation"]
+    T["T06 Adversarial tests"]
+    E["Recorded evidence / residual risk"]
+    G["Applicable release gate"]
+    C -->|"supports"| M
+    A -->|"design decision"| M
+    R -->|"correction"| M
+    M -->|"must preserve"| I
+    M -->|"tested by"| T
+    T -->|"record result"| E
+    E -->|"review before release"| G

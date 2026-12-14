@@ -1,0 +1,3105 @@
+{
+  "version": "3.2",
+  "semantics": "Explicit references and reviewed retrieval links only; not proof of test coverage.",
+  "nodes": [
+    {
+      "id": "C01",
+      "section": "01"
+    },
+    {
+      "id": "C02",
+      "section": "01"
+    },
+    {
+      "id": "C03",
+      "section": "01"
+    },
+    {
+      "id": "C04",
+      "section": "01"
+    },
+    {
+      "id": "C05",
+      "section": "01"
+    },
+    {
+      "id": "C06",
+      "section": "01"
+    },
+    {
+      "id": "C07",
+      "section": "01"
+    },
+    {
+      "id": "C08",
+      "section": "01"
+    },
+    {
+      "id": "C09",
+      "section": "01"
+    },
+    {
+      "id": "C10",
+      "section": "01"
+    },
+    {
+      "id": "H0",
+      "section": "02"
+    },
+    {
+      "id": "H1",
+      "section": "02"
+    },
+    {
+      "id": "H2",
+      "section": "02"
+    },
+    {
+      "id": "H3",
+      "section": "02"
+    },
+    {
+      "id": "H4",
+      "section": "02"
+    },
+    {
+      "id": "H5",
+      "section": "02"
+    },
+    {
+      "id": "H6",
+      "section": "02"
+    },
+    {
+      "id": "M01",
+      "section": "03"
+    },
+    {
+      "id": "M02",
+      "section": "03"
+    },
+    {
+      "id": "M03",
+      "section": "03"
+    },
+    {
+      "id": "M04",
+      "section": "03"
+    },
+    {
+      "id": "M05",
+      "section": "03"
+    },
+    {
+      "id": "M06",
+      "section": "03"
+    },
+    {
+      "id": "M07",
+      "section": "03"
+    },
+    {
+      "id": "M08",
+      "section": "03"
+    },
+    {
+      "id": "M09",
+      "section": "03"
+    },
+    {
+      "id": "M10",
+      "section": "03"
+    },
+    {
+      "id": "M11",
+      "section": "03"
+    },
+    {
+      "id": "M12",
+      "section": "03"
+    },
+    {
+      "id": "M13",
+      "section": "03"
+    },
+    {
+      "id": "E01",
+      "section": "10"
+    },
+    {
+      "id": "E02",
+      "section": "10"
+    },
+    {
+      "id": "E03",
+      "section": "10"
+    },
+    {
+      "id": "E04",
+      "section": "10"
+    },
+    {
+      "id": "E05",
+      "section": "10"
+    },
+    {
+      "id": "E06",
+      "section": "10"
+    },
+    {
+      "id": "E07",
+      "section": "10"
+    },
+    {
+      "id": "E08",
+      "section": "10"
+    },
+    {
+      "id": "HCP-01",
+      "section": "11"
+    },
+    {
+      "id": "HCP-02",
+      "section": "11"
+    },
+    {
+      "id": "HCP-03",
+      "section": "11"
+    },
+    {
+      "id": "HCP-04",
+      "section": "11"
+    },
+    {
+      "id": "HCP-05",
+      "section": "11"
+    },
+    {
+      "id": "HCP-06",
+      "section": "11"
+    },
+    {
+      "id": "T01",
+      "section": "17"
+    },
+    {
+      "id": "T02",
+      "section": "17"
+    },
+    {
+      "id": "T03",
+      "section": "17"
+    },
+    {
+      "id": "T04",
+      "section": "17"
+    },
+    {
+      "id": "T05",
+      "section": "17"
+    },
+    {
+      "id": "T06",
+      "section": "17"
+    },
+    {
+      "id": "T07",
+      "section": "17"
+    },
+    {
+      "id": "T08",
+      "section": "17"
+    },
+    {
+      "id": "T09",
+      "section": "17"
+    },
+    {
+      "id": "T10",
+      "section": "17"
+    },
+    {
+      "id": "T11",
+      "section": "17"
+    },
+    {
+      "id": "T12",
+      "section": "17"
+    },
+    {
+      "id": "T13",
+      "section": "17"
+    },
+    {
+      "id": "T14",
+      "section": "17"
+    },
+    {
+      "id": "T15",
+      "section": "17"
+    },
+    {
+      "id": "T16",
+      "section": "17"
+    },
+    {
+      "id": "T17",
+      "section": "17"
+    },
+    {
+      "id": "T18",
+      "section": "17"
+    },
+    {
+      "id": "T19",
+      "section": "17"
+    },
+    {
+      "id": "T20",
+      "section": "17"
+    },
+    {
+      "id": "T21",
+      "section": "17"
+    },
+    {
+      "id": "T22",
+      "section": "17"
+    },
+    {
+      "id": "T23",
+      "section": "17"
+    },
+    {
+      "id": "T24",
+      "section": "17"
+    },
+    {
+      "id": "T25",
+      "section": "17"
+    },
+    {
+      "id": "T26",
+      "section": "17"
+    },
+    {
+      "id": "T27",
+      "section": "17"
+    },
+    {
+      "id": "T28",
+      "section": "17"
+    },
+    {
+      "id": "T29",
+      "section": "17"
+    },
+    {
+      "id": "T30",
+      "section": "17"
+    },
+    {
+      "id": "T31",
+      "section": "17"
+    },
+    {
+      "id": "T32",
+      "section": "17"
+    },
+    {
+      "id": "T33",
+      "section": "17"
+    },
+    {
+      "id": "T34",
+      "section": "17"
+    },
+    {
+      "id": "G0",
+      "section": "18"
+    },
+    {
+      "id": "G1",
+      "section": "18"
+    },
+    {
+      "id": "G2",
+      "section": "18"
+    },
+    {
+      "id": "G3",
+      "section": "18"
+    },
+    {
+      "id": "G4",
+      "section": "18"
+    },
+    {
+      "id": "G5",
+      "section": "18"
+    },
+    {
+      "id": "CR-01",
+      "section": "19"
+    },
+    {
+      "id": "CR-02",
+      "section": "19"
+    },
+    {
+      "id": "CR-03",
+      "section": "19"
+    },
+    {
+      "id": "CR-04",
+      "section": "19"
+    },
+    {
+      "id": "CR-05",
+      "section": "19"
+    },
+    {
+      "id": "CR-06",
+      "section": "19"
+    },
+    {
+      "id": "CR-07",
+      "section": "19"
+    },
+    {
+      "id": "CR-08",
+      "section": "19"
+    },
+    {
+      "id": "CR-09",
+      "section": "19"
+    },
+    {
+      "id": "CR-10",
+      "section": "19"
+    },
+    {
+      "id": "CR-11",
+      "section": "19"
+    },
+    {
+      "id": "CR-12",
+      "section": "19"
+    },
+    {
+      "id": "CR-13",
+      "section": "19"
+    },
+    {
+      "id": "CR-14",
+      "section": "19"
+    },
+    {
+      "id": "CR-15",
+      "section": "19"
+    },
+    {
+      "id": "CR-16",
+      "section": "19"
+    },
+    {
+      "id": "CR-17",
+      "section": "19"
+    },
+    {
+      "id": "CR-18",
+      "section": "19"
+    },
+    {
+      "id": "CR-19",
+      "section": "19"
+    },
+    {
+      "id": "CR-20",
+      "section": "19"
+    },
+    {
+      "id": "CR-21",
+      "section": "19"
+    },
+    {
+      "id": "CR-22",
+      "section": "19"
+    },
+    {
+      "id": "CR-23",
+      "section": "19"
+    },
+    {
+      "id": "CR-24",
+      "section": "19"
+    },
+    {
+      "id": "CR-25",
+      "section": "19"
+    },
+    {
+      "id": "CR-26",
+      "section": "19"
+    },
+    {
+      "id": "CR-27",
+      "section": "19"
+    },
+    {
+      "id": "CR-28",
+      "section": "19"
+    },
+    {
+      "id": "ADR-01",
+      "section": "19"
+    },
+    {
+      "id": "ADR-02",
+      "section": "19"
+    },
+    {
+      "id": "ADR-03",
+      "section": "19"
+    },
+    {
+      "id": "ADR-04",
+      "section": "19"
+    },
+    {
+      "id": "ADR-05",
+      "section": "19"
+    },
+    {
+      "id": "ADR-06",
+      "section": "19"
+    },
+    {
+      "id": "ADR-07",
+      "section": "19"
+    },
+    {
+      "id": "ADR-08",
+      "section": "19"
+    },
+    {
+      "id": "ADR-09",
+      "section": "19"
+    },
+    {
+      "id": "ADR-10",
+      "section": "19"
+    },
+    {
+      "id": "ADR-11",
+      "section": "19"
+    },
+    {
+      "id": "ADR-12",
+      "section": "19"
+    },
+    {
+      "id": "ADR-13",
+      "section": "19"
+    },
+    {
+      "id": "ADR-14",
+      "section": "19"
+    },
+    {
+      "id": "ADR-15",
+      "section": "19"
+    },
+    {
+      "id": "ADR-16",
+      "section": "19"
+    },
+    {
+      "id": "ADR-17",
+      "section": "19"
+    },
+    {
+      "id": "ADR-18",
+      "section": "19"
+    },
+    {
+      "id": "ADR-19",
+      "section": "19"
+    },
+    {
+      "id": "ADR-20",
+      "section": "19"
+    },
+    {
+      "id": "I01",
+      "section": "19"
+    },
+    {
+      "id": "I02",
+      "section": "19"
+    },
+    {
+      "id": "I03",
+      "section": "19"
+    },
+    {
+      "id": "I04",
+      "section": "19"
+    },
+    {
+      "id": "I05",
+      "section": "19"
+    },
+    {
+      "id": "I06",
+      "section": "19"
+    },
+    {
+      "id": "I07",
+      "section": "19"
+    },
+    {
+      "id": "I08",
+      "section": "19"
+    },
+    {
+      "id": "I09",
+      "section": "19"
+    },
+    {
+      "id": "I10",
+      "section": "19"
+    },
+    {
+      "id": "I11",
+      "section": "19"
+    },
+    {
+      "id": "I12",
+      "section": "19"
+    },
+    {
+      "id": "I13",
+      "section": "19"
+    },
+    {
+      "id": "I14",
+      "section": "19"
+    },
+    {
+      "id": "I15",
+      "section": "19"
+    },
+    {
+      "id": "I16",
+      "section": "19"
+    },
+    {
+      "id": "F01",
+      "section": "17"
+    },
+    {
+      "id": "F02",
+      "section": "17"
+    },
+    {
+      "id": "F03",
+      "section": "17"
+    },
+    {
+      "id": "F04",
+      "section": "17"
+    },
+    {
+      "id": "F05",
+      "section": "17"
+    },
+    {
+      "id": "F06",
+      "section": "17"
+    },
+    {
+      "id": "F07",
+      "section": "17"
+    },
+    {
+      "id": "V01",
+      "section": "20"
+    },
+    {
+      "id": "V02",
+      "section": "20"
+    },
+    {
+      "id": "V03",
+      "section": "20"
+    },
+    {
+      "id": "V04",
+      "section": "20"
+    },
+    {
+      "id": "V05",
+      "section": "20"
+    },
+    {
+      "id": "V06",
+      "section": "20"
+    },
+    {
+      "id": "V07",
+      "section": "20"
+    },
+    {
+      "id": "V08",
+      "section": "20"
+    },
+    {
+      "id": "V09",
+      "section": "20"
+    },
+    {
+      "id": "V10",
+      "section": "20"
+    },
+    {
+      "id": "V11",
+      "section": "20"
+    },
+    {
+      "id": "V12",
+      "section": "20"
+    },
+    {
+      "id": "V13",
+      "section": "20"
+    },
+    {
+      "id": "V14",
+      "section": "20"
+    },
+    {
+      "id": "V15",
+      "section": "20"
+    },
+    {
+      "id": "V16",
+      "section": "20"
+    },
+    {
+      "id": "V17",
+      "section": "20"
+    },
+    {
+      "id": "V18",
+      "section": "20"
+    }
+  ],
+  "links": [
+    {
+      "source": "ADR-01",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-01",
+      "target": "T19",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-02",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-03",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-03",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-04",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-04",
+      "target": "T07",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-05",
+      "target": "T07",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-05",
+      "target": "T08",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-06",
+      "target": "T05",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-06",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-07",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-07",
+      "target": "T21",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-08",
+      "target": "T18",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-09",
+      "target": "T15",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-09",
+      "target": "T16",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-10",
+      "target": "T13",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-10",
+      "target": "T29",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-11",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-12",
+      "target": "T14",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-12",
+      "target": "T30",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-13",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-13",
+      "target": "T19",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-13",
+      "target": "T34",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-14",
+      "target": "T22",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-14",
+      "target": "T33",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-15",
+      "target": "T23",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-15",
+      "target": "T24",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-16",
+      "target": "T27",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-17",
+      "target": "T29",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-18",
+      "target": "F07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "ADR-18",
+      "target": "T26",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-19",
+      "target": "T30",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-20",
+      "target": "T28",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "ADR-20",
+      "target": "T32",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "C01",
+      "target": "T04",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T19",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T22",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T23",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T24",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T25",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T29",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C01",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T11",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T16",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T17",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T20",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T27",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T31",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C02",
+      "target": "T34",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T02",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T11",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T17",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T27",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T31",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C03",
+      "target": "T34",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T05",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T10",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T14",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T15",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T18",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T19",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T21",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T26",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T27",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T28",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C04",
+      "target": "T34",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T13",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T20",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T22",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T23",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T24",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T29",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C05",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T01",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T03",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T05",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T06",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T13",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T18",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T26",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T27",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T28",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C06",
+      "target": "T34",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T10",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T11",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T14",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T15",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T18",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T20",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T21",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T26",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T27",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T28",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T31",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C07",
+      "target": "T34",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T03",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T06",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T07",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T08",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T09",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T12",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T13",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T16",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T17",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T22",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T23",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T24",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T25",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T29",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C08",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T09",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T10",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T14",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T19",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T23",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T24",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T29",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T30",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C09",
+      "target": "T33",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C10",
+      "target": "T19",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C10",
+      "target": "T22",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C10",
+      "target": "T24",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "C10",
+      "target": "T32",
+      "relation": "constitutional_test"
+    },
+    {
+      "source": "CR-01",
+      "target": "T10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-01",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-01",
+      "target": "T19",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-01",
+      "target": "T19",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-02",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-02",
+      "target": "T20",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-03",
+      "target": "F01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-03",
+      "target": "F02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-03",
+      "target": "T10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-03",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-03",
+      "target": "T11",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-03",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-03",
+      "target": "T15",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-03",
+      "target": "T16",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-04",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-05",
+      "target": "T02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-05",
+      "target": "T02",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-05",
+      "target": "T05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-05",
+      "target": "T05",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-05",
+      "target": "T06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-05",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-06",
+      "target": "T08",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-07",
+      "target": "T02",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-07",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-08",
+      "target": "F05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-08",
+      "target": "T14",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-08",
+      "target": "T21",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-09",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-09",
+      "target": "T21",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-10",
+      "target": "T15",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-10",
+      "target": "T16",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-10",
+      "target": "T18",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-11",
+      "target": "T28",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-12",
+      "target": "T34",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-13",
+      "target": "T31",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-14",
+      "target": "T23",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-14",
+      "target": "T33",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-15",
+      "target": "T22",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-16",
+      "target": "T33",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "CR-17",
+      "target": "T23",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-18",
+      "target": "T24",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-18",
+      "target": "T32",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-19",
+      "target": "T25",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-20",
+      "target": "F07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-20",
+      "target": "T26",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-21",
+      "target": "T27",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-22",
+      "target": "T28",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-23",
+      "target": "T29",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-24",
+      "target": "T30",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-25",
+      "target": "T31",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-26",
+      "target": "T32",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-27",
+      "target": "T33",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "CR-28",
+      "target": "T34",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T11",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T12",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T13",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G1",
+      "target": "T14",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "G4",
+      "target": "F07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "I01",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I01",
+      "target": "T07",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I02",
+      "target": "T03",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I02",
+      "target": "T05",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I02",
+      "target": "T06",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I03",
+      "target": "T20",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I03",
+      "target": "T31",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I04",
+      "target": "T13",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I04",
+      "target": "T14",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I05",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I05",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I06",
+      "target": "T08",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I07",
+      "target": "T02",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I07",
+      "target": "T11",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I08",
+      "target": "T16",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I08",
+      "target": "T17",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I09",
+      "target": "T12",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I09",
+      "target": "T18",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I10",
+      "target": "T20",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I10",
+      "target": "T33",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I11",
+      "target": "T22",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I12",
+      "target": "T10",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I12",
+      "target": "T21",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I12",
+      "target": "T34",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I13",
+      "target": "T23",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I14",
+      "target": "T26",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I14",
+      "target": "T27",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I15",
+      "target": "T29",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "I16",
+      "target": "T26",
+      "relation": "reviewed_related_test_non_normative"
+    },
+    {
+      "source": "T01",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T01",
+      "target": "M01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T02",
+      "target": "C03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T02",
+      "target": "M02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T02",
+      "target": "M11",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T03",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T03",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T03",
+      "target": "M03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T03",
+      "target": "M06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T04",
+      "target": "C01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T04",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T04",
+      "target": "M04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T05",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T05",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T05",
+      "target": "M05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T05",
+      "target": "M06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T06",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T06",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T06",
+      "target": "M06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T07",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T07",
+      "target": "M07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T07",
+      "target": "M08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T08",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T08",
+      "target": "M07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T08",
+      "target": "M08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T09",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T09",
+      "target": "C09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T09",
+      "target": "M09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T10",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T10",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T10",
+      "target": "C09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T10",
+      "target": "M10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T10",
+      "target": "M13",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "C02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "C03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "M10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "M11",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T11",
+      "target": "M13",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T12",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T12",
+      "target": "M08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T13",
+      "target": "C05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T13",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T13",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T13",
+      "target": "M12",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T14",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T14",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T14",
+      "target": "C09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T14",
+      "target": "M12",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T14",
+      "target": "M13",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T15",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T15",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T15",
+      "target": "F01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T16",
+      "target": "C02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T16",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T16",
+      "target": "F02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T17",
+      "target": "C02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T17",
+      "target": "C03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T17",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T17",
+      "target": "F03",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T18",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T18",
+      "target": "C06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T18",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T18",
+      "target": "F04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "C01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "C09",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "C10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "M01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "M08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T19",
+      "target": "M13",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T20",
+      "target": "C02",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T20",
+      "target": "C05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T20",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T20",
+      "target": "M06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T20",
+      "target": "M12",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T21",
+      "target": "C04",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T21",
+      "target": "C07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T21",
+      "target": "F05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T22",
+      "target": "C01",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T22",
+      "target": "C05",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T22",
+      "target": "C08",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T22",
+      "target": "C10",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T22",
+      "target": "F06",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T23",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T24",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T24",
+      "target": "G3",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T25",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T26",
+      "target": "F07",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T26",
+      "target": "G4",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T27",
+      "target": "G1",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T27",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T28",
+      "target": "G3",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T29",
+      "target": "G1",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T29",
+      "target": "G3",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T30",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T31",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T32",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T32",
+      "target": "G3",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T33",
+      "target": "G2",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T34",
+      "target": "G1",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T34",
+      "target": "G3",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "T34",
+      "target": "G4",
+      "relation": "explicit_document_reference"
+    },
+    {
+      "source": "V01",
+      "target": "ADR-04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "ADR-08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "ADR-11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "I01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "I02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "M06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V01",
+      "target": "T06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "C01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "C04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "C05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "C08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "C09",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "I03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "I13",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V02",
+      "target": "T23",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "ADR-11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "ADR-17",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "I01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "I04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "I15",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "T06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V03",
+      "target": "T29",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V04",
+      "target": "ADR-02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V04",
+      "target": "ADR-03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V04",
+      "target": "C02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V04",
+      "target": "I05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V04",
+      "target": "T11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "I03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "I07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "M02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "M11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "T02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V05",
+      "target": "T31",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "I01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "I02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "M06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "M07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "T06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "T07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V06",
+      "target": "T09",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "I05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "I06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "M07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "M08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "T08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V07",
+      "target": "T12",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "E08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "I04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "I15",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "M12",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "T13",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V08",
+      "target": "T29",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V09",
+      "target": "ADR-16",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V09",
+      "target": "I14",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V09",
+      "target": "T27",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V09",
+      "target": "T30",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "ADR-16",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "ADR-18",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "I03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "I13",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "I14",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "I16",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "T23",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "T26",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V10",
+      "target": "T27",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "F05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-03",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "HCP-06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "I12",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "M10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "M13",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "T10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V11",
+      "target": "T21",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "I05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "I07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "M10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "M11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "M13",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "T10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V12",
+      "target": "T11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "ADR-08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "ADR-09",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "F01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "F02",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "F04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "I08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "I09",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "I12",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "T15",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "T16",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V13",
+      "target": "T18",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V14",
+      "target": "ADR-18",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V14",
+      "target": "F07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V14",
+      "target": "I14",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V14",
+      "target": "I16",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V14",
+      "target": "T26",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V15",
+      "target": "ADR-14",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V15",
+      "target": "F06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V15",
+      "target": "I11",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V15",
+      "target": "T22",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "C01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "C05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "C07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "C10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H0",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H1",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H2",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H3",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H4",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H5",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "H6",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "I10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "T22",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V16",
+      "target": "T33",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "F01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "F05",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "F06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "F07",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G0",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G1",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G2",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G3",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G4",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "G5",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "M01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "M06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "M10",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "T29",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V17",
+      "target": "T34",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "ADR-04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "C08",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "CR-04",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "I01",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "M06",
+      "relation": "diagram_reference"
+    },
+    {
+      "source": "V18",
+      "target": "T06",
+      "relation": "diagram_reference"
+    }
+  ]
+}

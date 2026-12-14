@@ -1,0 +1,16 @@
+flowchart TD
+    W["Untrusted agent / parser worker"]
+    K["Trusted typed IPC / kernel"]
+    V["Vault and credential broker"]
+    P["Approved provider"]
+    C["Isolated candidate build"]
+    O["Separately controlled test oracle"]
+    R["Human review / release signing"]
+    X["Client update verifier"]
+    W -->|"typed request only"| K
+    K -->|"permitted operation"| V
+    V -->|"reviewed adapter / scoped access"| P
+    C -->|"candidate artifact"| O
+    O -->|"independent evidence"| R
+    R -->|"signed artifact"| X
+    X -->|"verified compatible update"| W

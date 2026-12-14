@@ -1,0 +1,116 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "C01",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C01",
+        "Dignity",
+        "No scoring of human worth; no compulsory augmentation or exploitative dependency."
+      ],
+      "references": []
+    },
+    {
+      "id": "C02",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C02",
+        "Identity",
+        "Distinguish subject, device, agent and representation; no silent impersonation."
+      ],
+      "references": []
+    },
+    {
+      "id": "C03",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C03",
+        "Memory",
+        "Inspect, correct, export, restrict and delete governed records; explain limits."
+      ],
+      "references": []
+    },
+    {
+      "id": "C04",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C04",
+        "Freedom",
+        "Independent exit, documented formats, replaceable providers and manual operation."
+      ],
+      "references": []
+    },
+    {
+      "id": "C05",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C05",
+        "Voluntary evolution",
+        "Informed opt-in; no silent expansion of scope; safe withdrawal where feasible."
+      ],
+      "references": []
+    },
+    {
+      "id": "C06",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C06",
+        "Privacy",
+        "Minimum necessary data; separate disclosure authority; no sale of personal data."
+      ],
+      "references": []
+    },
+    {
+      "id": "C07",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C07",
+        "Continuity",
+        "Recover and migrate authorized information; never equate a copy with survival."
+      ],
+      "references": []
+    },
+    {
+      "id": "C08",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C08",
+        "Self-determination",
+        "Deterministic bounded delegation, explicit approval, revocation and oversight."
+      ],
+      "references": []
+    },
+    {
+      "id": "C09",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C09",
+        "Disconnect",
+        "Stop machine processing, revoke integrations and leave without permission."
+      ],
+      "references": []
+    },
+    {
+      "id": "C10",
+      "section": "01",
+      "heading": "Constitution (C01–C10)",
+      "cells": [
+        "C10",
+        "Equality",
+        "Equal dignity regardless of wealth, ability, biology or augmentation; accessibility."
+      ],
+      "references": []
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "CR-01",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-01",
+        "Section 09 defines bounded measurable sovereignty; no absolute claims.",
+        "T10,T19 and user understanding."
+      ],
+      "references": [
+        "T10",
+        "T19"
+      ]
+    },
+    {
+      "id": "CR-02",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-02",
+        "Section 05 separates subject, root, device, agent, representation, epochs.",
+        "Key enrollment and rotation review."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-03",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-03",
+        "Sections 05/09 quarantine restore; optional independent backup and cooperating leases.",
+        "T10,T11; F01/F02 spikes."
+      ],
+      "references": [
+        "F01",
+        "F02",
+        "T10",
+        "T11"
+      ]
+    },
+    {
+      "id": "CR-04",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-04",
+        "Section 04 narrows TCB; mandatory isolated worker and canonical confirmation.",
+        "OS-specific isolation and IPC tests."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-05",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-05",
+        "Section 06 class inheritance, context egress and dependency graph.",
+        "T02,T05,T06; classification residuals."
+      ],
+      "references": [
+        "T02",
+        "T05",
+        "T06"
+      ]
+    },
+    {
+      "id": "CR-06",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-06",
+        "Section 08 durable intent, UNKNOWN, retained reconciliation.",
+        "Fault injection and actual provider behavior."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-07",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-07",
+        "Sections 06/09 tombstones, restore warning, external deletion limits.",
+        "Rollback/deletion tests."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-08",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-08",
+        "Sections 05/10/11 suite/version migration and safe downgrade limits.",
+        "Crypto expert review; F05."
+      ],
+      "references": [
+        "F05"
+      ]
+    },
+    {
+      "id": "CR-09",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-09",
+        "Sections 04/11/16 separate open HCP from reference app.",
+        "Independent reader then second implementation."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-10",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-10",
+        "Section 12 optional replication, verification and coordinated modes.",
+        "Cost, durability and privacy benchmarks."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-11",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-11",
+        "Sections 10/15 signed releases, open specification and exit.",
+        "License, release keys and independent governance."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-12",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-12",
+        "Sections 03/15/18 narrow product and explicit validation.",
+        "Pilot and real unit economics."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-13",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-13",
+        "Section 06 temporal claims, preferences and derivative identities.",
+        "Provenance/conflict tests."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-14",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-14",
+        "Section 01 privacy, rights conflicts and constitution amendment process.",
+        "Human/legal/ethics review."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-15",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-15",
+        "Section 14 independent physical safety and research boundaries.",
+        "Device-specific independent validation, not MVP."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-16",
+      "section": "19",
+      "heading": "Corrective action register (from v2 review)",
+      "cells": [
+        "CR-16",
+        "Sections 01/02/14 future moral-status review without automatic personhood.",
+        "Scientific and ethical evidence, not an engineering promise."
+      ],
+      "references": []
+    },
+    {
+      "id": "CR-17",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-17",
+        "Purpose separate from task optimization; constitutional regression and user control.",
+        "T23; behavioral review, residual manipulation risk."
+      ],
+      "references": [
+        "T23"
+      ]
+    },
+    {
+      "id": "CR-18",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-18",
+        "Assist/Independent MVP; optional teaching/challenge later, no dependence optimization.",
+        "T24/T32; actual user benefit."
+      ],
+      "references": [
+        "T24",
+        "T32"
+      ]
+    },
+    {
+      "id": "CR-19",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-19",
+        "Evidence-aware uncertainty, calibrated abstention and escalation.",
+        "T25; labeled holdout, coverage/error."
+      ],
+      "references": [
+        "T25"
+      ]
+    },
+    {
+      "id": "CR-20",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-20",
+        "F07 voluntary, quarantined artifact exchange, never private memory pooling.",
+        "T26; poisoning/privacy tests and benefit."
+      ],
+      "references": [
+        "F07",
+        "T26"
+      ]
+    },
+    {
+      "id": "CR-21",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-21",
+        "Model-independent inheritance catalog, provenance, expiry and revalidation.",
+        "T27; comparative cross-model reuse."
+      ],
+      "references": [
+        "T27"
+      ]
+    },
+    {
+      "id": "CR-22",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-22",
+        "Maintainer charter, reproducible reader, succession packet and sunset plan.",
+        "T28; independent rebuild and succession drill."
+      ],
+      "references": [
+        "T28"
+      ]
+    },
+    {
+      "id": "CR-23",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-23",
+        "Separate proposal, oracle, review and signing; no self-approval.",
+        "T29; independent review before public beta."
+      ],
+      "references": [
+        "T29"
+      ]
+    },
+    {
+      "id": "CR-24",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-24",
+        "Removal/simplification as valid evolution, no security rollback.",
+        "T30; migration and retirement drill."
+      ],
+      "references": [
+        "T30"
+      ]
+    },
+    {
+      "id": "CR-25",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-25",
+        "Five temporal identity views, current choice, no inferred consent.",
+        "T31; conflict/correction fixtures."
+      ],
+      "references": [
+        "T31"
+      ]
+    },
+    {
+      "id": "CR-26",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-26",
+        "Resource-adaptive manual baseline, accessible UX, future low-cost variants.",
+        "T32; hardware/usability benchmarks."
+      ],
+      "references": [
+        "T32"
+      ]
+    },
+    {
+      "id": "CR-27",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-27",
+        "Voluntary continuity, no immortality mandate or promise.",
+        "T33; labeling, exit, future ethics review."
+      ],
+      "references": [
+        "T33"
+      ]
+    },
+    {
+      "id": "CR-28",
+      "section": "19",
+      "heading": "Corrective action register (v3 review)",
+      "cells": [
+        "CR-28",
+        "Portable-workspace proof plus separate commercial experiment.",
+        "T34; clean restore, model swap, independent implementation and demand."
+      ],
+      "references": [
+        "T34"
+      ]
+    }
+  ]
+}

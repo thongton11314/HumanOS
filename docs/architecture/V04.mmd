@@ -1,0 +1,15 @@
+flowchart TD
+    S["Stable subject ID"]
+    R["Recovery-protected root key"]
+    D["Enrolled device key"]
+    A["Scoped agent ID / grant"]
+    P["Representation ID / provenance"]
+    E["Authority epoch / policy revision"]
+    Q["Restored device in quarantine"]
+    S -->|"associated key lineage"| R
+    R -->|"enrollment / rotation"| D
+    D -->|"task delegation through kernel"| A
+    S -->|"distinct derivative"| P
+    D -->|"session / revision binding"| E
+    R -->|"recovery enrollment"| Q
+    Q -->|"fresh verified authority only"| E

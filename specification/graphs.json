@@ -1,0 +1,1873 @@
+{
+  "version": "3.2",
+  "status": "descriptive design projections; not runtime policy; extracted from published Mermaid",
+  "graphs": [
+    {
+      "id": "V01",
+      "title": "System architecture",
+      "sections": [
+        "04",
+        "07",
+        "10",
+        "12"
+      ],
+      "refs": [
+        "ADR-04",
+        "ADR-08",
+        "ADR-11",
+        "I01",
+        "I02",
+        "M06",
+        "T06"
+      ],
+      "description": "The kernel mediates privileged operations; external model disclosure passes through the egress guard. Optional trust services never grant authority.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Human / trusted confirmation"
+        },
+        {
+          "id": "K",
+          "label": "Authority plane / kernel"
+        },
+        {
+          "id": "AI",
+          "label": "Isolated intelligence worker"
+        },
+        {
+          "id": "D",
+          "label": "Data plane / vault"
+        },
+        {
+          "id": "E",
+          "label": "Egress guard"
+        },
+        {
+          "id": "B",
+          "label": "Execution broker"
+        },
+        {
+          "id": "L",
+          "label": "Approved model adapters"
+        },
+        {
+          "id": "S",
+          "label": "External services"
+        },
+        {
+          "id": "N",
+          "label": "Optional trust network"
+        },
+        {
+          "id": "U",
+          "label": "Separate release authority"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "human control",
+          "target": "K"
+        },
+        {
+          "source": "AI",
+          "label": "typed proposals",
+          "target": "K"
+        },
+        {
+          "source": "K",
+          "label": "authorized read",
+          "target": "D"
+        },
+        {
+          "source": "K",
+          "label": "disclosure decision",
+          "target": "E"
+        },
+        {
+          "source": "E",
+          "label": "permitted context",
+          "target": "L"
+        },
+        {
+          "source": "K",
+          "label": "valid permit",
+          "target": "B"
+        },
+        {
+          "source": "B",
+          "label": "reviewed adapter",
+          "target": "S"
+        },
+        {
+          "source": "D",
+          "label": "opt-in encrypted replicas / proofs",
+          "target": "N"
+        },
+        {
+          "source": "U",
+          "label": "verified release",
+          "target": "AI"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "title": "Constitutional governance",
+      "sections": [
+        "01",
+        "02",
+        "07",
+        "10"
+      ],
+      "refs": [
+        "C01",
+        "C04",
+        "C05",
+        "C08",
+        "C09",
+        "I03",
+        "I13",
+        "T23"
+      ],
+      "description": "Human purpose and constitutional constraints govern task objectives; learned preferences may shape suggestions but not grants.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Human-defined purpose"
+        },
+        {
+          "id": "C",
+          "label": "Constitution and safety constraints"
+        },
+        {
+          "id": "T",
+          "label": "Task-local objective"
+        },
+        {
+          "id": "P",
+          "label": "Explicit policy / grants"
+        },
+        {
+          "id": "A",
+          "label": "AI proposal"
+        },
+        {
+          "id": "K",
+          "label": "Deterministic kernel"
+        },
+        {
+          "id": "D",
+          "label": "Deny / ask / manual mode"
+        },
+        {
+          "id": "Y",
+          "label": "Authorized bounded action"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "sets / revises",
+          "target": "T"
+        },
+        {
+          "source": "H",
+          "label": "trusted control",
+          "target": "P"
+        },
+        {
+          "source": "C",
+          "label": "hard constraints",
+          "target": "K"
+        },
+        {
+          "source": "T",
+          "label": "task context",
+          "target": "A"
+        },
+        {
+          "source": "A",
+          "label": "untrusted proposal",
+          "target": "K"
+        },
+        {
+          "source": "P",
+          "label": "check authority",
+          "target": "K"
+        },
+        {
+          "source": "K",
+          "label": "missing / prohibited",
+          "target": "D"
+        },
+        {
+          "source": "K",
+          "label": "all gates satisfied",
+          "target": "Y"
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "title": "Trust boundaries and release isolation",
+      "sections": [
+        "04",
+        "10",
+        "13",
+        "16"
+      ],
+      "refs": [
+        "I01",
+        "I04",
+        "I15",
+        "ADR-11",
+        "ADR-17",
+        "T06",
+        "T29"
+      ],
+      "description": "Trusted OS/core and reviewed adapters remain residual trust assumptions. Candidate workers cannot access production secrets, test oracle or release keys.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "W",
+          "label": "Untrusted agent / parser worker"
+        },
+        {
+          "id": "K",
+          "label": "Trusted typed IPC / kernel"
+        },
+        {
+          "id": "V",
+          "label": "Vault and credential broker"
+        },
+        {
+          "id": "P",
+          "label": "Approved provider"
+        },
+        {
+          "id": "C",
+          "label": "Isolated candidate build"
+        },
+        {
+          "id": "O",
+          "label": "Separately controlled test oracle"
+        },
+        {
+          "id": "R",
+          "label": "Human review / release signing"
+        },
+        {
+          "id": "X",
+          "label": "Client update verifier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "W",
+          "label": "typed request only",
+          "target": "K"
+        },
+        {
+          "source": "K",
+          "label": "permitted operation",
+          "target": "V"
+        },
+        {
+          "source": "V",
+          "label": "reviewed adapter / scoped access",
+          "target": "P"
+        },
+        {
+          "source": "C",
+          "label": "candidate artifact",
+          "target": "O"
+        },
+        {
+          "source": "O",
+          "label": "independent evidence",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "signed artifact",
+          "target": "X"
+        },
+        {
+          "source": "X",
+          "label": "verified compatible update",
+          "target": "W"
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "title": "Identity and key hierarchy",
+      "sections": [
+        "05",
+        "09",
+        "11"
+      ],
+      "refs": [
+        "C02",
+        "ADR-02",
+        "ADR-03",
+        "I05",
+        "T11"
+      ],
+      "description": "Root and device keys have distinct purposes. A representation is a derivative, not the legal person or an authority successor.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "S",
+          "label": "Stable subject ID"
+        },
+        {
+          "id": "R",
+          "label": "Recovery-protected root key"
+        },
+        {
+          "id": "D",
+          "label": "Enrolled device key"
+        },
+        {
+          "id": "A",
+          "label": "Scoped agent ID / grant"
+        },
+        {
+          "id": "P",
+          "label": "Representation ID / provenance"
+        },
+        {
+          "id": "E",
+          "label": "Authority epoch / policy revision"
+        },
+        {
+          "id": "Q",
+          "label": "Restored device in quarantine"
+        }
+      ],
+      "edges": [
+        {
+          "source": "S",
+          "label": "associated key lineage",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "enrollment / rotation",
+          "target": "D"
+        },
+        {
+          "source": "D",
+          "label": "task delegation through kernel",
+          "target": "A"
+        },
+        {
+          "source": "S",
+          "label": "distinct derivative",
+          "target": "P"
+        },
+        {
+          "source": "D",
+          "label": "session / revision binding",
+          "target": "E"
+        },
+        {
+          "source": "R",
+          "label": "recovery enrollment",
+          "target": "Q"
+        },
+        {
+          "source": "Q",
+          "label": "fresh verified authority only",
+          "target": "E"
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "title": "Personal memory lifecycle",
+      "sections": [
+        "06",
+        "09"
+      ],
+      "refs": [
+        "M02",
+        "M11",
+        "I03",
+        "I07",
+        "T02",
+        "T31"
+      ],
+      "description": "Correction and deletion invalidate governed derivatives. Old backups and independent recipients are outside guaranteed erasure.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "S",
+          "label": "Authorized source"
+        },
+        {
+          "id": "P",
+          "label": "Isolated parse / provenance"
+        },
+        {
+          "id": "R",
+          "label": "Versioned record / claim"
+        },
+        {
+          "id": "D",
+          "label": "Derived search / summary"
+        },
+        {
+          "id": "Q",
+          "label": "Authorized retrieval"
+        },
+        {
+          "id": "C",
+          "label": "Human correction or deletion"
+        },
+        {
+          "id": "I",
+          "label": "Invalidate dependent artifacts"
+        },
+        {
+          "id": "T",
+          "label": "Encrypted suppression marker"
+        },
+        {
+          "id": "X",
+          "label": "Old backup / recipient limits"
+        }
+      ],
+      "edges": [
+        {
+          "source": "S",
+          "label": "import",
+          "target": "P"
+        },
+        {
+          "source": "P",
+          "label": "validate",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "derive with restrictions",
+          "target": "D"
+        },
+        {
+          "source": "D",
+          "label": "scope check",
+          "target": "Q"
+        },
+        {
+          "source": "R",
+          "label": "inspect / correct / delete",
+          "target": "C"
+        },
+        {
+          "source": "C",
+          "label": "dependency walk",
+          "target": "I"
+        },
+        {
+          "source": "I",
+          "label": "delete / suppress reimport",
+          "target": "T"
+        },
+        {
+          "source": "I",
+          "label": "rebuild allowed derivatives",
+          "target": "D"
+        },
+        {
+          "source": "T",
+          "label": "disclose residual limits",
+          "target": "X"
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "title": "Agent authorization and exact approval",
+      "sections": [
+        "06",
+        "07",
+        "08"
+      ],
+      "refs": [
+        "M06",
+        "M07",
+        "I01",
+        "I02",
+        "T06",
+        "T07",
+        "T09"
+      ],
+      "description": "All checks are conjunctive; unknown or stale state denies. For exact calendar writes, approval is single-use, session-bound and expires within five minutes or task deadline.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "P",
+          "label": "Typed proposal"
+        },
+        {
+          "id": "S",
+          "label": "Safety, session, actor and task"
+        },
+        {
+          "id": "R",
+          "label": "Revocation, data and scope"
+        },
+        {
+          "id": "B",
+          "label": "Expiry and budget"
+        },
+        {
+          "id": "A",
+          "label": "Required exact approval"
+        },
+        {
+          "id": "D",
+          "label": "Deny / expire / ask"
+        },
+        {
+          "id": "C",
+          "label": "Atomic permit consumption and intent"
+        },
+        {
+          "id": "X",
+          "label": "Broker dispatch authorization"
+        }
+      ],
+      "edges": [
+        {
+          "source": "P",
+          "label": "evaluate",
+          "target": "S"
+        },
+        {
+          "source": "S",
+          "label": "pass",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "pass",
+          "target": "B"
+        },
+        {
+          "source": "B",
+          "label": "pass",
+          "target": "A"
+        },
+        {
+          "source": "A",
+          "label": "valid approval if required",
+          "target": "C"
+        },
+        {
+          "source": "C",
+          "label": "persisted and current",
+          "target": "X"
+        },
+        {
+          "source": "S",
+          "label": "fail",
+          "target": "D"
+        },
+        {
+          "source": "R",
+          "label": "fail",
+          "target": "D"
+        },
+        {
+          "source": "B",
+          "label": "fail",
+          "target": "D"
+        },
+        {
+          "source": "A",
+          "label": "missing / stale",
+          "target": "D"
+        },
+        {
+          "source": "C",
+          "label": "race / persistence failure",
+          "target": "D"
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "title": "External execution and reconciliation",
+      "sections": [
+        "08",
+        "09"
+      ],
+      "refs": [
+        "M07",
+        "M08",
+        "I05",
+        "I06",
+        "T08",
+        "T12"
+      ],
+      "description": "State projection for external writes. UNKNOWN is durable; no blind retry. A new attempt requires proof of non-execution or tested idempotency plus fresh authorization. Restored intents never execute.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "PROPOSED",
+          "label": "PROPOSED"
+        },
+        {
+          "id": "AWAITING_APPROVAL",
+          "label": "AWAITING_APPROVAL"
+        },
+        {
+          "id": "AUTHORIZED",
+          "label": "AUTHORIZED"
+        },
+        {
+          "id": "DISPATCHING",
+          "label": "DISPATCHING"
+        },
+        {
+          "id": "DENIED",
+          "label": "DENIED"
+        },
+        {
+          "id": "REJECTED",
+          "label": "REJECTED"
+        },
+        {
+          "id": "CANCELLED",
+          "label": "CANCELLED"
+        },
+        {
+          "id": "EXPIRED",
+          "label": "EXPIRED"
+        },
+        {
+          "id": "SUCCEEDED",
+          "label": "SUCCEEDED"
+        },
+        {
+          "id": "FAILED",
+          "label": "FAILED (known)"
+        },
+        {
+          "id": "UNKNOWN",
+          "label": "UNKNOWN"
+        },
+        {
+          "id": "RECONCILIATION",
+          "label": "RECONCILIATION"
+        }
+      ],
+      "edges": [
+        {
+          "source": "PROPOSED",
+          "label": "valid proposal",
+          "target": "AWAITING_APPROVAL"
+        },
+        {
+          "source": "PROPOSED",
+          "label": "hard deny",
+          "target": "DENIED"
+        },
+        {
+          "source": "PROPOSED",
+          "label": "cancel",
+          "target": "CANCELLED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "valid exact approval",
+          "target": "AUTHORIZED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "human rejects",
+          "target": "REJECTED"
+        },
+        {
+          "source": "AWAITING_APPROVAL",
+          "label": "approval deadline",
+          "target": "EXPIRED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "stale authorization",
+          "target": "EXPIRED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "pause / revoke before dispatch",
+          "target": "CANCELLED"
+        },
+        {
+          "source": "AUTHORIZED",
+          "label": "consume permit + persist intent",
+          "target": "DISPATCHING"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "confirmed success",
+          "target": "SUCCEEDED"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "confirmed failure",
+          "target": "FAILED"
+        },
+        {
+          "source": "DISPATCHING",
+          "label": "timeout / uncertain crash",
+          "target": "UNKNOWN"
+        },
+        {
+          "source": "UNKNOWN",
+          "label": "lookup / human inspection",
+          "target": "RECONCILIATION"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "confirmed success",
+          "target": "SUCCEEDED"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "confirmed failure",
+          "target": "FAILED"
+        },
+        {
+          "source": "RECONCILIATION",
+          "label": "still uncertain",
+          "target": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "V08",
+      "title": "Governed AI Evolution Engine",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "M12",
+        "I04",
+        "I15",
+        "T13",
+        "T29"
+      ],
+      "description": "Stages E01–E08 govern promotion; failure or unknown evidence blocks release. Rollback never restores revoked authority or deleted data.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "E01",
+          "label": "E01 Observe"
+        },
+        {
+          "id": "E02",
+          "label": "E02 Hypothesize"
+        },
+        {
+          "id": "E03",
+          "label": "E03 Build isolated candidate"
+        },
+        {
+          "id": "E04",
+          "label": "E04 Evaluate independent tests"
+        },
+        {
+          "id": "E05",
+          "label": "E05 Human review"
+        },
+        {
+          "id": "E06",
+          "label": "E06 Shadow / stage"
+        },
+        {
+          "id": "E07",
+          "label": "E07 Promote verified signed artifact"
+        },
+        {
+          "id": "E08",
+          "label": "E08 Monitor / revert"
+        },
+        {
+          "id": "BLOCKED",
+          "label": "Blocked / record evidence"
+        },
+        {
+          "id": "SAFE",
+          "label": "Disable / compatible rollback / forward fix"
+        }
+      ],
+      "edges": [
+        {
+          "source": "E01",
+          "label": "hypothesis",
+          "target": "E02"
+        },
+        {
+          "source": "E02",
+          "label": "bounded experiment",
+          "target": "E03"
+        },
+        {
+          "source": "E03",
+          "label": "artifact digest",
+          "target": "E04"
+        },
+        {
+          "source": "E04",
+          "label": "all test gates pass",
+          "target": "E05"
+        },
+        {
+          "source": "E04",
+          "label": "fail / unknown",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E05",
+          "label": "human approval",
+          "target": "E06"
+        },
+        {
+          "source": "E05",
+          "label": "reject / absent",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E06",
+          "label": "stage + release gates pass",
+          "target": "E07"
+        },
+        {
+          "source": "E06",
+          "label": "regression",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E07",
+          "label": "verified client acceptance",
+          "target": "E08"
+        },
+        {
+          "source": "E07",
+          "label": "verification / acceptance fails",
+          "target": "BLOCKED"
+        },
+        {
+          "source": "E08",
+          "label": "regression / withdrawal",
+          "target": "SAFE"
+        },
+        {
+          "source": "E08",
+          "label": "authorized observations",
+          "target": "E01"
+        },
+        {
+          "source": "SAFE",
+          "label": "new proposal",
+          "target": "E01"
+        },
+        {
+          "source": "BLOCKED",
+          "label": "record and revise",
+          "target": "E01"
+        }
+      ]
+    },
+    {
+      "id": "V09",
+      "title": "Machine Intelligence Inheritance",
+      "sections": [
+        "10"
+      ],
+      "refs": [
+        "I14",
+        "ADR-16",
+        "T27",
+        "T30"
+      ],
+      "description": "Knowledge artifacts remain model-independent and must be revalidated on a new environment. Eligibility is not execution authority. A candidate can be refuted or returned to quarantine at any stage; only representative paths are drawn.",
+      "direction": "TD",
+      "kind": "state",
+      "nodes": [
+        {
+          "id": "PROPOSED",
+          "label": "Proposed"
+        },
+        {
+          "id": "QUARANTINED",
+          "label": "Quarantined"
+        },
+        {
+          "id": "TESTED",
+          "label": "Tested"
+        },
+        {
+          "id": "REVIEWED",
+          "label": "Reviewed"
+        },
+        {
+          "id": "ELIGIBLE",
+          "label": "Eligible"
+        },
+        {
+          "id": "ACTIVE",
+          "label": "Active"
+        },
+        {
+          "id": "STALE",
+          "label": "Stale"
+        },
+        {
+          "id": "RETIRED",
+          "label": "Retired"
+        },
+        {
+          "id": "REVOKED",
+          "label": "Revoked"
+        },
+        {
+          "id": "REFUTED",
+          "label": "Refuted"
+        }
+      ],
+      "edges": [
+        {
+          "source": "PROPOSED",
+          "label": "digest / provenance",
+          "target": "QUARANTINED"
+        },
+        {
+          "source": "QUARANTINED",
+          "label": "sandbox + checks",
+          "target": "TESTED"
+        },
+        {
+          "source": "TESTED",
+          "label": "independent evidence",
+          "target": "REVIEWED"
+        },
+        {
+          "source": "REVIEWED",
+          "label": "meets criteria",
+          "target": "ELIGIBLE"
+        },
+        {
+          "source": "ELIGIBLE",
+          "label": "E01–E08 promotion; fresh grants",
+          "target": "ACTIVE"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "expiry / dependency change",
+          "target": "STALE"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "simplification",
+          "target": "RETIRED"
+        },
+        {
+          "source": "ACTIVE",
+          "label": "withdrawal / unsafe",
+          "target": "REVOKED"
+        },
+        {
+          "source": "STALE",
+          "label": "revalidate",
+          "target": "QUARANTINED"
+        },
+        {
+          "source": "TESTED",
+          "label": "negative evidence",
+          "target": "REFUTED"
+        }
+      ]
+    },
+    {
+      "id": "V10",
+      "title": "Four evolutionary loops",
+      "sections": [
+        "02",
+        "10",
+        "12"
+      ],
+      "refs": [
+        "I03",
+        "I13",
+        "I14",
+        "I16",
+        "ADR-16",
+        "ADR-18",
+        "T23",
+        "T26",
+        "T27"
+      ],
+      "description": "The collective loop is future F07 and supplies consented artifacts, not private data or authority. Every loop remains governed by human controls.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Human authority / constitutional constraints"
+        },
+        {
+          "id": "P",
+          "label": "Personal adaptation"
+        },
+        {
+          "id": "M",
+          "label": "Machine intelligence improvement"
+        },
+        {
+          "id": "I",
+          "label": "Infrastructure evolution"
+        },
+        {
+          "id": "C",
+          "label": "Collective learning (F07 future)"
+        },
+        {
+          "id": "A",
+          "label": "Portable artifact catalog"
+        },
+        {
+          "id": "R",
+          "label": "Evidence-gated release"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "user control",
+          "target": "P"
+        },
+        {
+          "source": "H",
+          "label": "review",
+          "target": "M"
+        },
+        {
+          "source": "H",
+          "label": "review",
+          "target": "I"
+        },
+        {
+          "source": "H",
+          "label": "explicit contribution consent",
+          "target": "C"
+        },
+        {
+          "source": "P",
+          "label": "authorized evidence only",
+          "target": "A"
+        },
+        {
+          "source": "M",
+          "label": "validated artifacts",
+          "target": "A"
+        },
+        {
+          "source": "C",
+          "label": "quarantined contributions",
+          "target": "A"
+        },
+        {
+          "source": "A",
+          "label": "revalidation",
+          "target": "M"
+        },
+        {
+          "source": "M",
+          "label": "candidate",
+          "target": "R"
+        },
+        {
+          "source": "I",
+          "label": "candidate",
+          "target": "R"
+        }
+      ]
+    },
+    {
+      "id": "V11",
+      "title": "Human Continuity Protocol contracts",
+      "sections": [
+        "05",
+        "06",
+        "11"
+      ],
+      "refs": [
+        "M10",
+        "M13",
+        "F05",
+        "I12",
+        "T10",
+        "T21"
+      ],
+      "description": "HCP is a proposed versioned protocol family, not a finalized wire ABI. Exported policy templates never contain live authority.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "HCP-01 Archive / manifest"
+        },
+        {
+          "id": "I",
+          "label": "HCP-02 Identity lineage"
+        },
+        {
+          "id": "M",
+          "label": "HCP-03 Memory / provenance"
+        },
+        {
+          "id": "P",
+          "label": "HCP-04 Authority templates"
+        },
+        {
+          "id": "T",
+          "label": "HCP-05 Transport (future)"
+        },
+        {
+          "id": "E",
+          "label": "HCP-06 Embodiment (research)"
+        },
+        {
+          "id": "R",
+          "label": "Independent reader / importer"
+        },
+        {
+          "id": "G",
+          "label": "Fresh local grants"
+        }
+      ],
+      "edges": [
+        {
+          "source": "I",
+          "label": "records",
+          "target": "A"
+        },
+        {
+          "source": "M",
+          "label": "records",
+          "target": "A"
+        },
+        {
+          "source": "P",
+          "label": "templates only",
+          "target": "A"
+        },
+        {
+          "source": "A",
+          "label": "encrypted portable archive",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "explicit review only",
+          "target": "G"
+        },
+        {
+          "source": "T",
+          "label": "future replication / sync",
+          "target": "A"
+        },
+        {
+          "source": "E",
+          "label": "future session identity",
+          "target": "I"
+        }
+      ]
+    },
+    {
+      "id": "V12",
+      "title": "Backup, restore and disaster recovery",
+      "sections": [
+        "05",
+        "06",
+        "09",
+        "11"
+      ],
+      "refs": [
+        "M10",
+        "M11",
+        "M13",
+        "I05",
+        "I07",
+        "T10",
+        "T11"
+      ],
+      "description": "Restore is quarantined, with no live tokens, jobs or permits. Offline restore cannot prove latest deletion or revoke the former device.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "V",
+          "label": "Active vault"
+        },
+        {
+          "id": "A",
+          "label": "Encrypted consistent archive"
+        },
+        {
+          "id": "R",
+          "label": "Independent reader / clean device"
+        },
+        {
+          "id": "Q",
+          "label": "Quarantine; new device ID"
+        },
+        {
+          "id": "W",
+          "label": "Rollback / fork review"
+        },
+        {
+          "id": "P",
+          "label": "Provider credential rotation and reconciliation"
+        },
+        {
+          "id": "X",
+          "label": "Fresh human enrollment / grants"
+        },
+        {
+          "id": "N",
+          "label": "Read-only recovery"
+        }
+      ],
+      "edges": [
+        {
+          "source": "V",
+          "label": "exclude live authority",
+          "target": "A"
+        },
+        {
+          "source": "A",
+          "label": "verify manifest / keys",
+          "target": "R"
+        },
+        {
+          "source": "R",
+          "label": "restore atomically",
+          "target": "Q"
+        },
+        {
+          "source": "Q",
+          "label": "manual read",
+          "target": "N"
+        },
+        {
+          "source": "Q",
+          "label": "check freshness / deletion",
+          "target": "W"
+        },
+        {
+          "source": "W",
+          "label": "before writes resume",
+          "target": "P"
+        },
+        {
+          "source": "P",
+          "label": "fresh authority",
+          "target": "X"
+        },
+        {
+          "source": "W",
+          "label": "unresolved / offline",
+          "target": "N"
+        }
+      ]
+    },
+    {
+      "id": "V13",
+      "title": "Decentralized infrastructure boundaries",
+      "sections": [
+        "09",
+        "12"
+      ],
+      "refs": [
+        "F01",
+        "F02",
+        "F04",
+        "I08",
+        "I09",
+        "I12",
+        "ADR-08",
+        "ADR-09",
+        "T15",
+        "T16",
+        "T18"
+      ],
+      "description": "Replication, checkpoint verification and coordinated execution are separate optional capabilities. Third-party direct credentials can bypass fencing unless exclusively gateway-controlled.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Human chooses independent modes"
+        },
+        {
+          "id": "V",
+          "label": "Local authoritative vault"
+        },
+        {
+          "id": "R",
+          "label": "Encrypted replica endpoints (F01)"
+        },
+        {
+          "id": "P",
+          "label": "Opaque receipt commitment (F04)"
+        },
+        {
+          "id": "I",
+          "label": "Optional ICP anchor"
+        },
+        {
+          "id": "C",
+          "label": "Online coordinator / fenced lease (F02)"
+        },
+        {
+          "id": "B",
+          "label": "Cooperating exclusive credential gateway"
+        },
+        {
+          "id": "S",
+          "label": "Third-party service"
+        },
+        {
+          "id": "O",
+          "label": "Offline manual read"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "local foundation",
+          "target": "V"
+        },
+        {
+          "source": "H",
+          "label": "separate opt-in",
+          "target": "C"
+        },
+        {
+          "source": "V",
+          "label": "opt-in ciphertext",
+          "target": "R"
+        },
+        {
+          "source": "V",
+          "label": "salted checkpoint",
+          "target": "P"
+        },
+        {
+          "source": "P",
+          "label": "optional verify",
+          "target": "I"
+        },
+        {
+          "source": "C",
+          "label": "current lease required",
+          "target": "B"
+        },
+        {
+          "source": "B",
+          "label": "scoped provider call",
+          "target": "S"
+        },
+        {
+          "source": "V",
+          "label": "network unavailable",
+          "target": "O"
+        }
+      ]
+    },
+    {
+      "id": "V14",
+      "title": "Voluntary collective intelligence exchange",
+      "sections": [
+        "10",
+        "12"
+      ],
+      "refs": [
+        "F07",
+        "I14",
+        "I16",
+        "ADR-18",
+        "T26"
+      ],
+      "description": "Future only. No private memory pooling or imported authority. Public recipients may retain copies after withdrawal.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "D",
+          "label": "Draft public / licensed artifact"
+        },
+        {
+          "id": "P",
+          "label": "Rights and privacy check"
+        },
+        {
+          "id": "C",
+          "label": "Explicit publication consent"
+        },
+        {
+          "id": "S",
+          "label": "Signed package / registry"
+        },
+        {
+          "id": "Q",
+          "label": "Remote quarantine"
+        },
+        {
+          "id": "V",
+          "label": "Schema / size / license checks"
+        },
+        {
+          "id": "E",
+          "label": "Independent evidence + sandbox"
+        },
+        {
+          "id": "A",
+          "label": "Optional local promotion"
+        },
+        {
+          "id": "R",
+          "label": "Reject / retain correction notice"
+        }
+      ],
+      "edges": [
+        {
+          "source": "D",
+          "label": "review",
+          "target": "P"
+        },
+        {
+          "source": "P",
+          "label": "eligible",
+          "target": "C"
+        },
+        {
+          "source": "P",
+          "label": "fail",
+          "target": "R"
+        },
+        {
+          "source": "C",
+          "label": "consented",
+          "target": "S"
+        },
+        {
+          "source": "S",
+          "label": "import",
+          "target": "Q"
+        },
+        {
+          "source": "Q",
+          "label": "validate",
+          "target": "V"
+        },
+        {
+          "source": "V",
+          "label": "pass",
+          "target": "E"
+        },
+        {
+          "source": "V",
+          "label": "fail",
+          "target": "R"
+        },
+        {
+          "source": "E",
+          "label": "local E01–E08 gates",
+          "target": "A"
+        },
+        {
+          "source": "E",
+          "label": "fail",
+          "target": "R"
+        }
+      ]
+    },
+    {
+      "id": "V15",
+      "title": "Robotic embodiment and independent safety",
+      "sections": [
+        "14"
+      ],
+      "refs": [
+        "F06",
+        "I11",
+        "ADR-14",
+        "T22"
+      ],
+      "description": "Research only. Device-specific safety is independent of AI, cloud and chain; authorization AND safety AND environmental permission are required.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Human / assistive interface"
+        },
+        {
+          "id": "K",
+          "label": "Digital authorization"
+        },
+        {
+          "id": "G",
+          "label": "Isolated command gateway"
+        },
+        {
+          "id": "S",
+          "label": "Independent local safety controller"
+        },
+        {
+          "id": "E",
+          "label": "Environmental / operational limits"
+        },
+        {
+          "id": "M",
+          "label": "Actuator"
+        },
+        {
+          "id": "X",
+          "label": "Device-specific safe state"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "intent",
+          "target": "K"
+        },
+        {
+          "source": "K",
+          "label": "valid bounded command",
+          "target": "G"
+        },
+        {
+          "source": "G",
+          "label": "freshness / sequence",
+          "target": "S"
+        },
+        {
+          "source": "E",
+          "label": "safety inputs",
+          "target": "S"
+        },
+        {
+          "source": "S",
+          "label": "all checks pass",
+          "target": "M"
+        },
+        {
+          "source": "S",
+          "label": "unsafe / stale / lost control",
+          "target": "X"
+        }
+      ]
+    },
+    {
+      "id": "V16",
+      "title": "Human-machine research horizons",
+      "sections": [
+        "02",
+        "14"
+      ],
+      "refs": [
+        "C01",
+        "C05",
+        "C07",
+        "C10",
+        "I10",
+        "T22",
+        "T33"
+      ],
+      "description": "Independent horizons, not a mandatory sequence or prediction. Conscious experience transfer is unproven and outside product commitments.",
+      "direction": "LR",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "H",
+          "label": "Voluntary human choice"
+        },
+        {
+          "id": "H0",
+          "label": "H0 Biological choice"
+        },
+        {
+          "id": "H1",
+          "label": "H1 Informational continuity"
+        },
+        {
+          "id": "H2",
+          "label": "H2 Cognitive augmentation"
+        },
+        {
+          "id": "H3",
+          "label": "H3 Multi-embodiment"
+        },
+        {
+          "id": "H4",
+          "label": "H4 Neural integration"
+        },
+        {
+          "id": "H5",
+          "label": "H5 Functional representation"
+        },
+        {
+          "id": "H6",
+          "label": "H6 Phenomenal continuity (unproven)"
+        }
+      ],
+      "edges": [
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H0"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H1"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H2"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H3"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H4"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H5"
+        },
+        {
+          "source": "H",
+          "label": "independent horizon",
+          "target": "H6"
+        }
+      ]
+    },
+    {
+      "id": "V17",
+      "title": "Development release gates",
+      "sections": [
+        "17",
+        "18"
+      ],
+      "refs": [
+        "M01",
+        "M06",
+        "M10",
+        "F01",
+        "F05",
+        "F06",
+        "F07",
+        "T29",
+        "T34"
+      ],
+      "description": "Only G0 and synthetic G1 work are approved now. Each subsequent gate requires evidence; future research is not an MVP dependency.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "G0",
+          "label": "G0 Feasibility"
+        },
+        {
+          "id": "G1",
+          "label": "G1 Synthetic sovereignty core"
+        },
+        {
+          "id": "G2",
+          "label": "G2 Useful alpha"
+        },
+        {
+          "id": "G3",
+          "label": "G3 Reviewed beta / pilot"
+        },
+        {
+          "id": "G4",
+          "label": "G4 Portable expansion"
+        },
+        {
+          "id": "G5",
+          "label": "G5 Embodiment research"
+        },
+        {
+          "id": "S",
+          "label": "Stop / narrow / revise"
+        }
+      ],
+      "edges": [
+        {
+          "source": "G0",
+          "label": "feasible controls",
+          "target": "G1"
+        },
+        {
+          "source": "G1",
+          "label": "applicable tests pass",
+          "target": "G2"
+        },
+        {
+          "source": "G2",
+          "label": "independent review + gates",
+          "target": "G3"
+        },
+        {
+          "source": "G3",
+          "label": "value + separate F01–F05/F07 gates",
+          "target": "G4"
+        },
+        {
+          "source": "G0",
+          "label": "fail",
+          "target": "S"
+        },
+        {
+          "source": "G1",
+          "label": "fail",
+          "target": "S"
+        },
+        {
+          "source": "G2",
+          "label": "fail",
+          "target": "S"
+        },
+        {
+          "source": "G3",
+          "label": "fail",
+          "target": "S"
+        },
+        {
+          "source": "G0",
+          "label": "separate research track / approvals",
+          "target": "G5"
+        }
+      ]
+    },
+    {
+      "id": "V18",
+      "title": "Requirements and test traceability",
+      "sections": [
+        "17",
+        "19",
+        "20"
+      ],
+      "refs": [
+        "C08",
+        "M06",
+        "I01",
+        "T06",
+        "CR-04",
+        "ADR-04"
+      ],
+      "description": "Example trace uses existing IDs; full traceability is indexed in specification/traceability.json. Documentation checks are not implementation test results.",
+      "direction": "TD",
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "C",
+          "label": "C08 Self-determination"
+        },
+        {
+          "id": "M",
+          "label": "M06 Kernel-mediated operations"
+        },
+        {
+          "id": "I",
+          "label": "I01 No model-originated authority"
+        },
+        {
+          "id": "A",
+          "label": "ADR-04 Deterministic kernel"
+        },
+        {
+          "id": "R",
+          "label": "CR-04 Runtime isolation"
+        },
+        {
+          "id": "T",
+          "label": "T06 Adversarial tests"
+        },
+        {
+          "id": "E",
+          "label": "Recorded evidence / residual risk"
+        },
+        {
+          "id": "G",
+          "label": "Applicable release gate"
+        }
+      ],
+      "edges": [
+        {
+          "source": "C",
+          "label": "supports",
+          "target": "M"
+        },
+        {
+          "source": "A",
+          "label": "design decision",
+          "target": "M"
+        },
+        {
+          "source": "R",
+          "label": "correction",
+          "target": "M"
+        },
+        {
+          "source": "M",
+          "label": "must preserve",
+          "target": "I"
+        },
+        {
+          "source": "M",
+          "label": "tested by",
+          "target": "T"
+        },
+        {
+          "source": "T",
+          "label": "record result",
+          "target": "E"
+        },
+        {
+          "source": "E",
+          "label": "review before release",
+          "target": "G"
+        }
+      ]
+    }
+  ]
+}

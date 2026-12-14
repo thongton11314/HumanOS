@@ -1,0 +1,20 @@
+flowchart TD
+    H["Human / trusted confirmation"]
+    K["Authority plane / kernel"]
+    AI["Isolated intelligence worker"]
+    D["Data plane / vault"]
+    E["Egress guard"]
+    B["Execution broker"]
+    L["Approved model adapters"]
+    S["External services"]
+    N["Optional trust network"]
+    U["Separate release authority"]
+    H -->|"human control"| K
+    AI -->|"typed proposals"| K
+    K -->|"authorized read"| D
+    K -->|"disclosure decision"| E
+    E -->|"permitted context"| L
+    K -->|"valid permit"| B
+    B -->|"reviewed adapter"| S
+    D -->|"opt-in encrypted replicas / proofs"| N
+    U -->|"verified release"| AI

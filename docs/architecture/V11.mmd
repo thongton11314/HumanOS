@@ -1,0 +1,16 @@
+flowchart TD
+    A["HCP-01 Archive / manifest"]
+    I["HCP-02 Identity lineage"]
+    M["HCP-03 Memory / provenance"]
+    P["HCP-04 Authority templates"]
+    T["HCP-05 Transport (future)"]
+    E["HCP-06 Embodiment (research)"]
+    R["Independent reader / importer"]
+    G["Fresh local grants"]
+    I -->|"records"| A
+    M -->|"records"| A
+    P -->|"templates only"| A
+    A -->|"encrypted portable archive"| R
+    R -->|"explicit review only"| G
+    T -->|"future replication / sync"| A
+    E -->|"future session identity"| I

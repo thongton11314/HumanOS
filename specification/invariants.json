@@ -1,0 +1,166 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "I01",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I01 Authority never arises from model output.",
+        "Kernel grants/approval; trusted human surface and endpoint assumed."
+      ],
+      "references": []
+    },
+    {
+      "id": "I02",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I02 Read does not imply disclose or execute.",
+        "Independent destination and action checks."
+      ],
+      "references": []
+    },
+    {
+      "id": "I03",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I03 Learning never changes consent.",
+        "Preferences are claims; policy revisions require explicit trusted control."
+      ],
+      "references": []
+    },
+    {
+      "id": "I04",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I04 Updates cannot silently widen authority.",
+        "Manifest capability diff and fresh grants; signed publisher still trusted."
+      ],
+      "references": []
+    },
+    {
+      "id": "I05",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I05 Restore does not restore execution.",
+        "New device/session, quarantine, no tokens/permits/jobs; old device not remotely revoked automatically."
+      ],
+      "references": []
+    },
+    {
+      "id": "I06",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I06 Uncertain side effects are not blindly retried.",
+        "Durable UNKNOWN and reconciliation; provider support needed."
+      ],
+      "references": []
+    },
+    {
+      "id": "I07",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I07 Deletion applies to active governed copies.",
+        "Dependency purge and tombstones; external and old backups remain limited."
+      ],
+      "references": []
+    },
+    {
+      "id": "I08",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I08 Offline independence is not global consistency.",
+        "Local read/recovery; coordinated writes require cooperating online gate."
+      ],
+      "references": []
+    },
+    {
+      "id": "I09",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I09 Verification is not factual truth.",
+        "Signed receipt/proof semantics explicitly limited."
+      ],
+      "references": []
+    },
+    {
+      "id": "I10",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I10 Continuity is not consciousness transfer.",
+        "Separate identity lineage and marketing/research gates."
+      ],
+      "references": []
+    },
+    {
+      "id": "I11",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I11 Physical safety cannot be delegated away.",
+        "Separate local safety controller and device-specific validation."
+      ],
+      "references": []
+    },
+    {
+      "id": "I12",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I12 Failure of a provider cannot invalidate recoverable owned data.",
+        "Open export, recovery reader, migration and replacement; surviving copies and keys required."
+      ],
+      "references": []
+    },
+    {
+      "id": "I13",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I13 Optimization cannot define human purpose.",
+        "Task-local goals, voluntary assistance and independent behavioral review; no guarantee against every subtle manipulation."
+      ],
+      "references": []
+    },
+    {
+      "id": "I14",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I14 Inherited artifacts do not inherit authority.",
+        "Quarantine, evidence revalidation, fresh grants, recipient-side controls."
+      ],
+      "references": []
+    },
+    {
+      "id": "I15",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I15 An evaluator cannot authorize its own candidate.",
+        "Separate oracle/release roles and evidence; independent review before public beta."
+      ],
+      "references": []
+    },
+    {
+      "id": "I16",
+      "section": "19",
+      "heading": "Cross-system invariants and contradictions resolved at design level",
+      "cells": [
+        "I16 Collective learning never implies personal disclosure.",
+        "Separate publication consent, license/privacy review and local opt-out; recipient retention limits."
+      ],
+      "references": []
+    }
+  ]
+}

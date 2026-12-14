@@ -1,0 +1,18 @@
+flowchart TD
+    H["Human authority / constitutional constraints"]
+    P["Personal adaptation"]
+    M["Machine intelligence improvement"]
+    I["Infrastructure evolution"]
+    C["Collective learning (F07 future)"]
+    A["Portable artifact catalog"]
+    R["Evidence-gated release"]
+    H -->|"user control"| P
+    H -->|"review"| M
+    H -->|"review"| I
+    H -->|"explicit contribution consent"| C
+    P -->|"authorized evidence only"| A
+    M -->|"validated artifacts"| A
+    C -->|"quarantined contributions"| A
+    A -->|"revalidation"| M
+    M -->|"candidate"| R
+    I -->|"candidate"| R

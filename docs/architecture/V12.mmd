@@ -1,0 +1,17 @@
+flowchart TD
+    V["Active vault"]
+    A["Encrypted consistent archive"]
+    R["Independent reader / clean device"]
+    Q["Quarantine; new device ID"]
+    W["Rollback / fork review"]
+    P["Provider credential rotation and reconciliation"]
+    X["Fresh human enrollment / grants"]
+    N["Read-only recovery"]
+    V -->|"exclude live authority"| A
+    A -->|"verify manifest / keys"| R
+    R -->|"restore atomically"| Q
+    Q -->|"manual read"| N
+    Q -->|"check freshness / deletion"| W
+    W -->|"before writes resume"| P
+    P -->|"fresh authority"| X
+    W -->|"unresolved / offline"| N

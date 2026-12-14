@@ -1,0 +1,19 @@
+flowchart TD
+    S["Authorized source"]
+    P["Isolated parse / provenance"]
+    R["Versioned record / claim"]
+    D["Derived search / summary"]
+    Q["Authorized retrieval"]
+    C["Human correction or deletion"]
+    I["Invalidate dependent artifacts"]
+    T["Encrypted suppression marker"]
+    X["Old backup / recipient limits"]
+    S -->|"import"| P
+    P -->|"validate"| R
+    R -->|"derive with restrictions"| D
+    D -->|"scope check"| Q
+    R -->|"inspect / correct / delete"| C
+    C -->|"dependency walk"| I
+    I -->|"delete / suppress reimport"| T
+    I -->|"rebuild allowed derivatives"| D
+    T -->|"disclose residual limits"| X

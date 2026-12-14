@@ -1,0 +1,66 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "HCP-01",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-01 Archive",
+        "Versioned manifest, object inventory, encryption suites, integrity, schema discovery, export/import. MVP subset."
+      ],
+      "references": []
+    },
+    {
+      "id": "HCP-02",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-02 Identity",
+        "Subject/device/agent/representation identifiers, key transitions and signed lineage. MVP subset."
+      ],
+      "references": []
+    },
+    {
+      "id": "HCP-03",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-03 Memory",
+        "Source, record, claim, preference, derivation, provenance and deletion metadata. MVP subset."
+      ],
+      "references": []
+    },
+    {
+      "id": "HCP-04",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-04 Authority",
+        "Portable policy templates and constraints; never portable live credentials or approval tokens. MVP subset."
+      ],
+      "references": []
+    },
+    {
+      "id": "HCP-05",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-05 Transport",
+        "Capability negotiation, sync conflicts, authenticated replication, optional coordinated authority. Future."
+      ],
+      "references": []
+    },
+    {
+      "id": "HCP-06",
+      "section": "11",
+      "heading": "",
+      "cells": [
+        "HCP-06 Embodiment",
+        "Session identity, capability and command schema with separate physical safety. Research."
+      ],
+      "references": []
+    }
+  ]
+}

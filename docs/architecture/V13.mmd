@@ -1,0 +1,18 @@
+flowchart TD
+    H["Human chooses independent modes"]
+    V["Local authoritative vault"]
+    R["Encrypted replica endpoints (F01)"]
+    P["Opaque receipt commitment (F04)"]
+    I["Optional ICP anchor"]
+    C["Online coordinator / fenced lease (F02)"]
+    B["Cooperating exclusive credential gateway"]
+    S["Third-party service"]
+    O["Offline manual read"]
+    H -->|"local foundation"| V
+    H -->|"separate opt-in"| C
+    V -->|"opt-in ciphertext"| R
+    V -->|"salted checkpoint"| P
+    P -->|"optional verify"| I
+    C -->|"current lease required"| B
+    B -->|"scoped provider call"| S
+    V -->|"network unavailable"| O

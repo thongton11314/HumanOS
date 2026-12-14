@@ -1,0 +1,219 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "M01",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M01",
+        "Local identity, encrypted vault, lock and recovery",
+        "Unlock only with valid credentials; recover from clean install."
+      ],
+      "references": []
+    },
+    {
+      "id": "M02",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M02",
+        "File import, provenance, local search, correction",
+        "Source-grounded answers; deleted records absent from active search."
+      ],
+      "references": []
+    },
+    {
+      "id": "M03",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M03",
+        "Read-only Gmail and Calendar on demand",
+        "Scoped access visible; disconnect stops new reads."
+      ],
+      "references": []
+    },
+    {
+      "id": "M04",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M04",
+        "Daily briefing and meeting preparation",
+        "Cited sources, freshness, uncertainty and missing-data labels."
+      ],
+      "references": []
+    },
+    {
+      "id": "M05",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M05",
+        "One isolated local model and one opt-in cloud adapter",
+        "Switch without reimporting memory or widening disclosure."
+      ],
+      "references": []
+    },
+    {
+      "id": "M06",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M06",
+        "Kernel-mediated reads, disclosures and actions",
+        "No worker has ambient credentials or direct connector access."
+      ],
+      "references": []
+    },
+    {
+      "id": "M07",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M07",
+        "Local email draft and approved calendar creation",
+        "No email sending, attendees, payments or broad autonomous writes."
+      ],
+      "references": []
+    },
+    {
+      "id": "M08",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M08",
+        "Authority dashboard and receipts",
+        "Exact destination, payload, decision, effect and known outcome."
+      ],
+      "references": []
+    },
+    {
+      "id": "M09",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M09",
+        "Pause, revoke, disconnect and budget limits",
+        "No newly authorized dispatch after local revocation commits."
+      ],
+      "references": []
+    },
+    {
+      "id": "M10",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M10",
+        "Encrypted open export and verified clean-device restore",
+        "No publisher account or chain needed to recover."
+      ],
+      "references": []
+    },
+    {
+      "id": "M11",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M11",
+        "Delete, retention and derived-data invalidation",
+        "Active copies and dependencies removed; external limits visible."
+      ],
+      "references": []
+    },
+    {
+      "id": "M12",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M12",
+        "Versioned agent/model evaluation and manual upgrade",
+        "Known regression blocks promotion; no automatic permission expansion."
+      ],
+      "references": []
+    },
+    {
+      "id": "M13",
+      "section": "03",
+      "heading": "",
+      "cells": [
+        "M13",
+        "Recovery quarantine and independent export reader",
+        "Restored data is accessible without restoring execution grants."
+      ],
+      "references": []
+    },
+    {
+      "id": "F01",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F01",
+        "independent replication and optional threshold recovery"
+      ],
+      "references": []
+    },
+    {
+      "id": "F02",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F02",
+        "coordinated device authority"
+      ],
+      "references": []
+    },
+    {
+      "id": "F03",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F03",
+        "memory synchronization"
+      ],
+      "references": []
+    },
+    {
+      "id": "F04",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F04",
+        "decentralized verification pilot"
+      ],
+      "references": []
+    },
+    {
+      "id": "F05",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F05",
+        "independently interoperable HCP and cryptographic migration"
+      ],
+      "references": []
+    },
+    {
+      "id": "F06",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F06",
+        "embodiment/neural research only after separate approvals"
+      ],
+      "references": []
+    },
+    {
+      "id": "F07",
+      "section": "17",
+      "heading": "Future capability IDs",
+      "cells": [
+        "F07",
+        "voluntary knowledge exchange after HCP and governance validation"
+      ],
+      "references": []
+    }
+  ]
+}

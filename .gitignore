@@ -1,0 +1,12 @@
+target/
+node_modules/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+.DS_Store

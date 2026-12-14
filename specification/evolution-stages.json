@@ -1,0 +1,94 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "E01",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E01",
+        "Observe",
+        "Authorized telemetry or user feedback; local by default; source and consent recorded."
+      ],
+      "references": []
+    },
+    {
+      "id": "E02",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E02",
+        "Hypothesize",
+        "Proposal with measurable expected benefit, baseline, threat impact, test and stop rule."
+      ],
+      "references": []
+    },
+    {
+      "id": "E03",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E03",
+        "Build",
+        "Versioned candidate in isolated workspace; dependency pins and artifact digest; no live secrets."
+      ],
+      "references": []
+    },
+    {
+      "id": "E04",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E04",
+        "Evaluate",
+        "Frozen holdout, adversarial tests, deterministic security invariants, cost/latency and compatibility."
+      ],
+      "references": []
+    },
+    {
+      "id": "E05",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E05",
+        "Review",
+        "Human approves or rejects with evidence and residual risk; conflicts disclosed; no self-approval."
+      ],
+      "references": []
+    },
+    {
+      "id": "E06",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E06",
+        "Shadow / stage",
+        "Replay or shadow on approved data with no side effects; limited canary only after gates."
+      ],
+      "references": []
+    },
+    {
+      "id": "E07",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E07",
+        "Promote",
+        "Signed artifact verified by client; capabilities diff reviewed; fresh grants where needed."
+      ],
+      "references": []
+    },
+    {
+      "id": "E08",
+      "section": "10",
+      "heading": "Evolution state machine (E01–E08)",
+      "cells": [
+        "E08",
+        "Monitor / revert",
+        "Local health checks, user disable, failure triggers, compatible rollback or forward recovery."
+      ],
+      "references": []
+    }
+  ]
+}

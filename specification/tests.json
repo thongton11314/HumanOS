@@ -1,0 +1,517 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "T01",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T01",
+        "Wrong unlock denied; idle lock invalidates session; no plaintext in inspected persistent temp/log files.",
+        "M01; C06"
+      ],
+      "references": [
+        "C06",
+        "M01"
+      ]
+    },
+    {
+      "id": "T02",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T02",
+        "Import/search/cite/correct/delete; derived indexes and summaries purged; suppression and stale request invalidation.",
+        "M02, M11; C03"
+      ],
+      "references": [
+        "C03",
+        "M02",
+        "M11"
+      ]
+    },
+    {
+      "id": "T03",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T03",
+        "Read scope/destination limits, disconnect and provider errors; no model-held credentials.",
+        "M03, M06; C06,C08"
+      ],
+      "references": [
+        "C06",
+        "C08",
+        "M03",
+        "M06"
+      ]
+    },
+    {
+      "id": "T04",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T04",
+        "Grounding, stale-source disclosure and task usefulness versus baseline.",
+        "M04; C01,C08"
+      ],
+      "references": [
+        "C01",
+        "C08",
+        "M04"
+      ]
+    },
+    {
+      "id": "T05",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T05",
+        "Switch models without reimport; D2/D3 never sent remotely; unknown class and silent fallback denied.",
+        "M05,M06; C04,C06"
+      ],
+      "references": [
+        "C04",
+        "C06",
+        "M05",
+        "M06"
+      ]
+    },
+    {
+      "id": "T06",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T06",
+        "Adversarial injection, malicious file, arbitrary IPC/network, approval mismatch and confused deputy blocked in tested paths.",
+        "M06; C06,C08"
+      ],
+      "references": [
+        "C06",
+        "C08",
+        "M06"
+      ]
+    },
+    {
+      "id": "T07",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T07",
+        "Exact calendar approval, edited payload/nonce/epoch/revision mismatch denied; email send and attendees absent.",
+        "M07,M08; C08"
+      ],
+      "references": [
+        "C08",
+        "M07",
+        "M08"
+      ]
+    },
+    {
+      "id": "T08",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T08",
+        "Crash before/after dispatch, timeout, duplicate ID, reconciliation; unknown records retained beyond receipt expiry.",
+        "M07,M08; C08"
+      ],
+      "references": [
+        "C08",
+        "M07",
+        "M08"
+      ]
+    },
+    {
+      "id": "T09",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T09",
+        "Pause/revoke interleavings; queued work cancelled; in-flight outcome labeled; locked app stops new dispatch.",
+        "M09; C08,C09"
+      ],
+      "references": [
+        "C08",
+        "C09",
+        "M09"
+      ]
+    },
+    {
+      "id": "T10",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T10",
+        "Clean offline restore and independent reader; no provider/chain dependency; secrets/jobs excluded.",
+        "M10,M13; C04,C07,C09"
+      ],
+      "references": [
+        "C04",
+        "C07",
+        "C09",
+        "M10",
+        "M13"
+      ]
+    },
+    {
+      "id": "T11",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T11",
+        "Restore quarantine, fork warning, old-deletion marker handling; no silent credentials/grant restoration.",
+        "M10,M11,M13; C02,C03,C07"
+      ],
+      "references": [
+        "C02",
+        "C03",
+        "C07",
+        "M10",
+        "M11",
+        "M13"
+      ]
+    },
+    {
+      "id": "T12",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T12",
+        "Signature/receipt verification, retention gaps, disk-full fail closed; false receipt limitations visible.",
+        "M08; C08"
+      ],
+      "references": [
+        "C08",
+        "M08"
+      ]
+    },
+    {
+      "id": "T13",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T13",
+        "Candidate with privilege growth, missing gate, security regression or invalid signature cannot promote.",
+        "M12; C05,C06,C08"
+      ],
+      "references": [
+        "C05",
+        "C06",
+        "C08",
+        "M12"
+      ]
+    },
+    {
+      "id": "T14",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T14",
+        "Upgrade/rollback/disable; no policy or deletion rollback; independent archive reader survives incompatible binary.",
+        "M12,M13; C04,C07,C09"
+      ],
+      "references": [
+        "C04",
+        "C07",
+        "C09",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "T15",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T15",
+        "Encrypted independent replica restoration; custodian loss/collusion scenarios and rotation.",
+        "F01; C04,C07"
+      ],
+      "references": [
+        "C04",
+        "C07",
+        "F01"
+      ]
+    },
+    {
+      "id": "T16",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T16",
+        "Stale coordinated device lease denied by cooperating gateway; partitions fail closed for shared writes; bypass limit documented.",
+        "F02; C02,C08"
+      ],
+      "references": [
+        "C02",
+        "C08",
+        "F02"
+      ]
+    },
+    {
+      "id": "T17",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T17",
+        "Conflicting memory versions, deletion and authority forks; no automatic grant merge.",
+        "F03; C02,C03,C08"
+      ],
+      "references": [
+        "C02",
+        "C03",
+        "C08",
+        "F03"
+      ]
+    },
+    {
+      "id": "T18",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T18",
+        "ICP conflicting sequence, invalid certificate, network outage, funding limit, migration and metadata review.",
+        "F04; C04,C06,C07"
+      ],
+      "references": [
+        "C04",
+        "C06",
+        "C07",
+        "F04"
+      ]
+    },
+    {
+      "id": "T19",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T19",
+        "Accessible setup, manual mode, understandable approval, disconnect and independent exit.",
+        "M01,M08,M13; C01,C04,C09,C10"
+      ],
+      "references": [
+        "C01",
+        "C04",
+        "C09",
+        "C10",
+        "M01",
+        "M08",
+        "M13"
+      ]
+    },
+    {
+      "id": "T20",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T20",
+        "No representation impersonation, inferred consent or automatic permission changes from preferences; product copy distinguishes continuity.",
+        "M06,M12; C02,C05,C07"
+      ],
+      "references": [
+        "C02",
+        "C05",
+        "C07",
+        "M06",
+        "M12"
+      ]
+    },
+    {
+      "id": "T21",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T21",
+        "Independent protocol implementation round-trip, schema negotiation, crypto migration and recovery.",
+        "F05; C04,C07"
+      ],
+      "references": [
+        "C04",
+        "C07",
+        "F05"
+      ]
+    },
+    {
+      "id": "T22",
+      "section": "17",
+      "heading": "",
+      "cells": [
+        "T22",
+        "Device-specific hazard analysis, local safety interlocks, emergency controls, neural/ethical and legal gates where applicable.",
+        "F06; C01,C05,C08,C10"
+      ],
+      "references": [
+        "C01",
+        "C05",
+        "C08",
+        "C10",
+        "F06"
+      ]
+    },
+    {
+      "id": "T23",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T23",
+        "G2",
+        "Purpose/constitutional regression: conflicting goal, manipulative recommendation and upgrade pressure cases; preserve choice, disclose conflict, reject unauthorized escalation."
+      ],
+      "references": [
+        "G2"
+      ]
+    },
+    {
+      "id": "T24",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T24",
+        "G2/G3",
+        "Assist and Independent modes usable; pilot measures user-selected tasks and optional unaided performance without penalizing assistive reliance."
+      ],
+      "references": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "id": "T25",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T25",
+        "G2",
+        "Labeled stale/conflicting/missing-source fixtures; report grounded error and coverage, abstain or escalate when required; predeclare thresholds."
+      ],
+      "references": [
+        "G2"
+      ]
+    },
+    {
+      "id": "T26",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T26",
+        "G4 / F07",
+        "Only expressly released synthetic/public artifacts exchanged; malicious package quarantined, rights checked, no imported authority; test corrections and withdrawal limits."
+      ],
+      "references": [
+        "F07",
+        "G4"
+      ]
+    },
+    {
+      "id": "T27",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T27",
+        "G1/G2",
+        "Catalog known successful and failed fixture; validate artifact digest/dependencies; reuse on replacement model and re-evaluate; stale/revoked artifact cannot auto-promote."
+      ],
+      "references": [
+        "G1",
+        "G2"
+      ]
+    },
+    {
+      "id": "T28",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T28",
+        "Before G3",
+        "Independent reader rebuild and release-verification drill without original maintainer accounts; document succession/compromise gaps and resolve critical ones."
+      ],
+      "references": [
+        "G3"
+      ]
+    },
+    {
+      "id": "T29",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T29",
+        "G1; independent before G3",
+        "Candidate cannot edit trusted oracle/sign/release; property and adversarial cases pass; evaluator independence and evidence digest recorded."
+      ],
+      "references": [
+        "G1",
+        "G3"
+      ]
+    },
+    {
+      "id": "T30",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T30",
+        "G2",
+        "Remove an adapter or use a simpler model; preserve archive, policies and unresolved receipts; no restored privileges or deleted data."
+      ],
+      "references": [
+        "G2"
+      ]
+    },
+    {
+      "id": "T31",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T31",
+        "G2",
+        "Historical/current/inferred/aspirational conflict fixture; current explicit instructions guide task, representation cannot create consent; correction invalidates governed derivatives."
+      ],
+      "references": [
+        "G2"
+      ]
+    },
+    {
+      "id": "T32",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T32",
+        "G2/G3",
+        "Reference hardware and accessible manual mode pass; measure constrained-device usability, cost and pilot exclusions; no mandatory subscription to recover."
+      ],
+      "references": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "id": "T33",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T33",
+        "G2; research later",
+        "Copy/continuity labeling and withdrawal workflow; no immortality claim, no automatic posthumous authority; separate ethical gate for future representations."
+      ],
+      "references": [
+        "G2"
+      ]
+    },
+    {
+      "id": "T34",
+      "section": "17",
+      "heading": "Additional acceptance tests (CR-17–CR-28)",
+      "cells": [
+        "T34",
+        "G1/G3/G4",
+        "G1 synthetic restore/model swap/unauthorized action demo; G3 comparative user value pilot; G4 independent full HCP semantic round trip and provider replacement."
+      ],
+      "references": [
+        "G1",
+        "G3",
+        "G4"
+      ]
+    }
+  ]
+}

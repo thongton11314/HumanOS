@@ -1,0 +1,29 @@
+flowchart TD
+    PROPOSED["PROPOSED"]
+    AWAITING_APPROVAL["AWAITING_APPROVAL"]
+    AUTHORIZED["AUTHORIZED"]
+    DISPATCHING["DISPATCHING"]
+    DENIED["DENIED"]
+    REJECTED["REJECTED"]
+    CANCELLED["CANCELLED"]
+    EXPIRED["EXPIRED"]
+    SUCCEEDED["SUCCEEDED"]
+    FAILED["FAILED (known)"]
+    UNKNOWN["UNKNOWN"]
+    RECONCILIATION["RECONCILIATION"]
+    PROPOSED -->|"valid proposal"| AWAITING_APPROVAL
+    PROPOSED -->|"hard deny"| DENIED
+    PROPOSED -->|"cancel"| CANCELLED
+    AWAITING_APPROVAL -->|"valid exact approval"| AUTHORIZED
+    AWAITING_APPROVAL -->|"human rejects"| REJECTED
+    AWAITING_APPROVAL -->|"approval deadline"| EXPIRED
+    AUTHORIZED -->|"stale authorization"| EXPIRED
+    AUTHORIZED -->|"pause / revoke before dispatch"| CANCELLED
+    AUTHORIZED -->|"consume permit + persist intent"| DISPATCHING
+    DISPATCHING -->|"confirmed success"| SUCCEEDED
+    DISPATCHING -->|"confirmed failure"| FAILED
+    DISPATCHING -->|"timeout / uncertain crash"| UNKNOWN
+    UNKNOWN -->|"lookup / human inspection"| RECONCILIATION
+    RECONCILIATION -->|"confirmed success"| SUCCEEDED
+    RECONCILIATION -->|"confirmed failure"| FAILED
+    RECONCILIATION -->|"still uncertain"| UNKNOWN

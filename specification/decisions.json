@@ -1,0 +1,208 @@
+{
+  "version": "3.2",
+  "source": "docs/design-baseline.md",
+  "records": [
+    {
+      "id": "ADR-01",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-01",
+        "Local-first MVP, not globally enforced single device; better confidentiality/control, limited remote availability."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-02",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-02",
+        "Root separate from daily device signing; more recovery complexity, reduced root exposure."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-03",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-03",
+        "Restore in quarantine; usability friction accepted to prevent accidental duplicate action."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-04",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-04",
+        "Deterministic authority with untrusted AI; reduced autonomy, inspectable boundaries."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-05",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-05",
+        "Exact approvals and durable uncertain state; extra UX and storage, safer external effects."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-06",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-06",
+        "Local D2 and no D3 model access; fewer cloud capabilities, reduced disclosure."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-07",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-07",
+        "Open HCP archive first; protocol scope grows only with proven interoperability."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-08",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-08",
+        "Optional ICP proof adapter; avoids chain dependency, requires separate verification review."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-09",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-09",
+        "Encrypted replication and coordinated execution separate; avoid assuming availability implies authorization."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-10",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-10",
+        "Evidence-gated AI evolution, no autonomous privileged self-modification; slower promotion, controlled regressions."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-11",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-11",
+        "Modular monolith plus actual sandbox boundaries; avoid service complexity while preserving replaceability."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-12",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-12",
+        "Signed versions with safe migration and no authority rollback; older versions may become read-only."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-13",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-13",
+        "Open recovery, no mandatory token, no data resale; monetization must earn recurring value."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-14",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-14",
+        "Independent physical safety, neural research and phenomenal continuity out of MVP; preserve scientific integrity."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-15",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-15",
+        "Task-local purpose and voluntary assistance; prohibit engagement/dependence as optimization goals."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-16",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-16",
+        "Artifact-level inheritance with revalidation rather than assumed model-weight transfer."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-17",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-17",
+        "Independent evaluation/release control; solo synthetic development not independent assurance."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-18",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-18",
+        "Voluntary artifact exchange F07; no centralized personal memory or automatic collective authority."
+      ],
+      "references": [
+        "F07"
+      ]
+    },
+    {
+      "id": "ADR-19",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-19",
+        "Simplification and exit drills are release evidence; no rollback of security state."
+      ],
+      "references": []
+    },
+    {
+      "id": "ADR-20",
+      "section": "19",
+      "heading": "Decision register",
+      "cells": [
+        "ADR-20",
+        "Resource-adaptive manual baseline and explicit stewardship succession."
+      ],
+      "references": []
+    }
+  ]
+}

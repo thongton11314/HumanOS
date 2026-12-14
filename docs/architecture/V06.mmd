@@ -1,0 +1,20 @@
+flowchart TD
+    P["Typed proposal"]
+    S["Safety, session, actor and task"]
+    R["Revocation, data and scope"]
+    B["Expiry and budget"]
+    A["Required exact approval"]
+    D["Deny / expire / ask"]
+    C["Atomic permit consumption and intent"]
+    X["Broker dispatch authorization"]
+    P -->|"evaluate"| S
+    S -->|"pass"| R
+    R -->|"pass"| B
+    B -->|"pass"| A
+    A -->|"valid approval if required"| C
+    C -->|"persisted and current"| X
+    S -->|"fail"| D
+    R -->|"fail"| D
+    B -->|"fail"| D
+    A -->|"missing / stale"| D
+    C -->|"race / persistence failure"| D

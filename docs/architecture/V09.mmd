@@ -1,0 +1,21 @@
+flowchart TD
+    PROPOSED["Proposed"]
+    QUARANTINED["Quarantined"]
+    TESTED["Tested"]
+    REVIEWED["Reviewed"]
+    ELIGIBLE["Eligible"]
+    ACTIVE["Active"]
+    STALE["Stale"]
+    RETIRED["Retired"]
+    REVOKED["Revoked"]
+    REFUTED["Refuted"]
+    PROPOSED -->|"digest / provenance"| QUARANTINED
+    QUARANTINED -->|"sandbox + checks"| TESTED
+    TESTED -->|"independent evidence"| REVIEWED
+    REVIEWED -->|"meets criteria"| ELIGIBLE
+    ELIGIBLE -->|"E01–E08 promotion; fresh grants"| ACTIVE
+    ACTIVE -->|"expiry / dependency change"| STALE
+    ACTIVE -->|"simplification"| RETIRED
+    ACTIVE -->|"withdrawal / unsafe"| REVOKED
+    STALE -->|"revalidate"| QUARANTINED
+    TESTED -->|"negative evidence"| REFUTED
