@@ -1,6 +1,6 @@
 {
   "version": "3.2",
-  "status": "descriptive design projections; not runtime policy; extracted from published Mermaid",
+  "status": "descriptive design projections; not runtime policy",
   "graphs": [
     {
       "id": "V01",
