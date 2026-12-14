@@ -1,0 +1,20 @@
+[package]
+name = "hcp-protocol"
+description = "HCP B01: protocol schemas, canonical encoding, digests and invariants (G0/G1, synthetic data only)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+hex.workspace = true
+rand_core.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
