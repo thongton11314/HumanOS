@@ -15,8 +15,8 @@ pub enum IdError {
 }
 
 macro_rules! hcp_id {
-    ($(#[$m:meta])* $name:ident, $prefix:literal) => {
-        $(#[$m])*
+    ($name:ident, $prefix:literal, $doc:literal) => {
+        #[doc = $doc]
         #[derive(Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord)]
         pub struct $name([u8; 16]);
 
@@ -76,32 +76,47 @@ macro_rules! hcp_id {
     };
 }
 
-hcp_id!(/// HCP subject (a person's stable random ID; not verified legal status).
-    SubjectId, "sub");
-hcp_id!(/// Enrolled device instance. Restore always creates a new one.
-    DeviceId, "dev");
-hcp_id!(/// Runtime/workflow agent instance; holds only scoped expiring grants.
-    AgentId, "agt");
-hcp_id!(/// Labeled derivative representation; never inherits identity or authority.
-    RepresentationId, "rep");
-hcp_id!(/// Governed memory record.
-    RecordId, "rec");
-hcp_id!(/// Provenance source (file, account item, ...).
-    SourceId, "src");
-hcp_id!(/// Claim derived from or asserted about sources.
-    ClaimId, "clm");
-hcp_id!(/// User task that binds agents, grants and budgets.
-    TaskId, "tsk");
-hcp_id!(/// Authenticated local session.
-    SessionId, "ses");
-hcp_id!(/// Broker job (durable intent).
-    JobId, "job");
-hcp_id!(/// Grant issued by the kernel.
-    GrantId, "grt");
-hcp_id!(/// Encrypted archive.
-    ArchiveId, "arc");
-hcp_id!(/// Key record in a key lineage.
-    KeyId, "key");
+hcp_id!(
+    SubjectId,
+    "sub",
+    "HCP subject (a person's stable random ID; not verified legal status)."
+);
+hcp_id!(
+    DeviceId,
+    "dev",
+    "Enrolled device instance. Restore always creates a new one."
+);
+hcp_id!(
+    AgentId,
+    "agt",
+    "Runtime/workflow agent instance; holds only scoped expiring grants."
+);
+hcp_id!(
+    RepresentationId,
+    "rep",
+    "Labeled derivative representation; never inherits identity or authority."
+);
+hcp_id!(RecordId, "rec", "Governed memory record.");
+hcp_id!(
+    SourceId,
+    "src",
+    "Provenance source (file, account item, ...)."
+);
+hcp_id!(
+    ClaimId,
+    "clm",
+    "Claim derived from or asserted about sources."
+);
+hcp_id!(
+    TaskId,
+    "tsk",
+    "User task that binds agents, grants and budgets."
+);
+hcp_id!(SessionId, "ses", "Authenticated local session.");
+hcp_id!(JobId, "job", "Broker job (durable intent).");
+hcp_id!(GrantId, "grt", "Grant issued by the kernel.");
+hcp_id!(ArchiveId, "arc", "Encrypted archive.");
+hcp_id!(KeyId, "key", "Key record in a key lineage.");
 
 #[cfg(test)]
 mod tests {
