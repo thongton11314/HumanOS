@@ -1,28 +1,43 @@
-# HumanOS
+# HumanOS v3.2 — AI-readable architecture package
 
-**Sovereign Human Continuity — Machine-Readable Architecture v3.2**
-
-An evolving open-protocol and personal intelligence project for preserving human agency, portable identity, memory and authorized continuity across technological generations. HumanOS is not a promise of consciousness transfer or immortality.
-
-**Status:** Design baseline; conditional GO for G0 feasibility and synthetic G1 prototyping only. No production implementation or runtime acceptance tests are claimed.
+Documentation revision of v3.1, preserving its normative engineering decisions and release boundaries. This package is a design specification, not a deployed implementation.
 
 ## Start here
 
-- [Complete design specification](HumanOS_Design_v3.2.md) — 20 chapters, 18 Mermaid diagrams.
-- [Normative baseline](docs/design-baseline.md) — Sections 01–19; authoritative engineering requirements.
-- [AI agent instructions](AGENTS.md) — discovery, governance and change discipline.
-- [Architecture index](specification/architecture-index.json) and [traceability](specification/traceability.json) — structured identifiers and references.
-- [Architecture diagram sources](docs/architecture/) — V01–V18 Mermaid.
-- [Requirements](specification/requirements.json), [invariants](specification/invariants.json), [tests](specification/tests.json), [decisions](specification/decisions.json), [release gates](specification/release-gates.json).
+| File | Purpose |
+|---|---|
+| `HumanOS_Design_v3.2.md` | Complete reading edition, original Sections 01–19 plus 18 Mermaid diagrams in Section 20. |
+| `docs/design-baseline.md` | Editable normative prose and tables. |
+| `AGENTS.md` | Discovery and change instructions for AI development agents. |
+| `specification/architecture-index.json` | Stable IDs, counts, source and diagram paths. |
+| `specification/traceability.json` | Typed cross-references and reviewed, non-normative retrieval links. |
+| `specification/graphs.json` | Editable graph definitions; common source for Mermaid and visual projections. |
+| `specification/state-machines.json` | Selected descriptive state-transition graphs, not runtime code. |
+| `specification/*.json` | Generated constitutional, requirements, invariant, acceptance-test, ADR, criticism, gate, HCP, evolution and horizon catalogs. |
+| `docs/architecture/` | V01–V18 Mermaid, Graphviz DOT, scalable SVG and PNG. |
+| `tools/` | Offline generation and consistency validation. |
 
-## Repository import status
+The Word reading edition is supplied separately and is a release snapshot, not an authoring source. Update it when publishing a new documentation release.
 
-This initial commit publishes the Markdown design, extracted Mermaid and structured reference catalogs from v3.2. The separately supplied full architecture ZIP contains additional rendered images, original generation/render scripts and manifest; those are not imported in this initial text-only snapshot. The original document's commands referring to those scripts apply to that full package. No application code, deployment, or license has been finalized.
+## Validate or update
 
-## Development principles
+From this directory with Python 3.9+:
 
-Human authority first. Local-first, cloud-optional and blockchain-assisted. Explicit consent, bounded agent permissions, independent recovery, evidence-gated AI evolution, and safe exit. Never store private personal data or credentials in this public repository.
+```sh
+python tools/build_spec.py --check
+```
 
-## Next steps
+After an approved change, regenerate and review:
 
-Complete the package import; then execute G0/G1 as specified in Section 18. Preserve stable IDs and require evidence-backed architectural decisions. Later capabilities require independent gates.
+```sh
+python tools/build_spec.py
+# If graphs changed, install Graphviz and run:
+python tools/render_graphs.py
+python tools/build_spec.py --check
+```
+
+The check validates expected ID counts, uniqueness, resolvable catalog references, diagram node endpoints, selected forbidden transitions, generated output freshness and render-manifest hashes. It is not a comprehensive semantic verifier, formal security proof, or runtime acceptance suite. Rendered figures use Graphviz; Mermaid source is supplied for GitHub rendering, which has not been independently executed in this environment. Review diagram changes against the baseline and run the actual implementation's acceptance tests before release.
+
+## Authority and status
+
+Normative Sections 01–19 prevail; the atlas and catalogs are retrieval projections. All implementation/research acceptance criteria remain unexecuted by this package. G0 feasibility and synthetic G1 prototyping are the approved scope; later stages require their own evidence and approvals. No wire ABI or token requirement is introduced. No private data or live credentials belong in this package.
