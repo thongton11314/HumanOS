@@ -1,6 +1,6 @@
 {
   "version": "3.2",
-  "status": "Descriptive transition projections; normative prose prevails",
+  "status": "Descriptive transition projections, not executable state machine or complete wire ABI; guards and recovery semantics in Sections 08 and 10 prevail.",
   "machines": [
     {
       "id": "V07",
@@ -73,83 +73,83 @@
       "edges": [
         {
           "source": "PROPOSED",
-          "label": "valid proposal",
-          "target": "AWAITING_APPROVAL"
+          "target": "AWAITING_APPROVAL",
+          "label": "valid proposal"
         },
         {
           "source": "PROPOSED",
-          "label": "hard deny",
-          "target": "DENIED"
+          "target": "DENIED",
+          "label": "hard deny"
         },
         {
           "source": "PROPOSED",
-          "label": "cancel",
-          "target": "CANCELLED"
+          "target": "CANCELLED",
+          "label": "cancel"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "valid exact approval",
-          "target": "AUTHORIZED"
+          "target": "AUTHORIZED",
+          "label": "valid exact approval"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "human rejects",
-          "target": "REJECTED"
+          "target": "REJECTED",
+          "label": "human rejects"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "approval deadline",
-          "target": "EXPIRED"
+          "target": "EXPIRED",
+          "label": "approval deadline"
         },
         {
           "source": "AUTHORIZED",
-          "label": "stale authorization",
-          "target": "EXPIRED"
+          "target": "EXPIRED",
+          "label": "stale authorization"
         },
         {
           "source": "AUTHORIZED",
-          "label": "pause / revoke before dispatch",
-          "target": "CANCELLED"
+          "target": "CANCELLED",
+          "label": "pause / revoke before dispatch"
         },
         {
           "source": "AUTHORIZED",
-          "label": "consume permit + persist intent",
-          "target": "DISPATCHING"
+          "target": "DISPATCHING",
+          "label": "consume permit + persist intent"
         },
         {
           "source": "DISPATCHING",
-          "label": "confirmed success",
-          "target": "SUCCEEDED"
+          "target": "SUCCEEDED",
+          "label": "confirmed success"
         },
         {
           "source": "DISPATCHING",
-          "label": "confirmed failure",
-          "target": "FAILED"
+          "target": "FAILED",
+          "label": "confirmed failure"
         },
         {
           "source": "DISPATCHING",
-          "label": "timeout / uncertain crash",
-          "target": "UNKNOWN"
+          "target": "UNKNOWN",
+          "label": "timeout / uncertain crash"
         },
         {
           "source": "UNKNOWN",
-          "label": "lookup / human inspection",
-          "target": "RECONCILIATION"
+          "target": "RECONCILIATION",
+          "label": "lookup / human inspection"
         },
         {
           "source": "RECONCILIATION",
-          "label": "confirmed success",
-          "target": "SUCCEEDED"
+          "target": "SUCCEEDED",
+          "label": "confirmed success"
         },
         {
           "source": "RECONCILIATION",
-          "label": "confirmed failure",
-          "target": "FAILED"
+          "target": "FAILED",
+          "label": "confirmed failure"
         },
         {
           "source": "RECONCILIATION",
-          "label": "still uncertain",
-          "target": "UNKNOWN"
+          "target": "UNKNOWN",
+          "label": "still uncertain"
         }
       ]
     },
@@ -214,78 +214,78 @@
       "edges": [
         {
           "source": "E01",
-          "label": "hypothesis",
-          "target": "E02"
+          "target": "E02",
+          "label": "hypothesis"
         },
         {
           "source": "E02",
-          "label": "bounded experiment",
-          "target": "E03"
+          "target": "E03",
+          "label": "bounded experiment"
         },
         {
           "source": "E03",
-          "label": "artifact digest",
-          "target": "E04"
+          "target": "E04",
+          "label": "artifact digest"
         },
         {
           "source": "E04",
-          "label": "all test gates pass",
-          "target": "E05"
+          "target": "E05",
+          "label": "all test gates pass"
         },
         {
           "source": "E04",
-          "label": "fail / unknown",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "fail / unknown"
         },
         {
           "source": "E05",
-          "label": "human approval",
-          "target": "E06"
+          "target": "E06",
+          "label": "human approval"
         },
         {
           "source": "E05",
-          "label": "reject / absent",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "reject / absent"
         },
         {
           "source": "E06",
-          "label": "stage + release gates pass",
-          "target": "E07"
+          "target": "E07",
+          "label": "stage + release gates pass"
         },
         {
           "source": "E06",
-          "label": "regression",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "regression"
         },
         {
           "source": "E07",
-          "label": "verified client acceptance",
-          "target": "E08"
+          "target": "E08",
+          "label": "verified client acceptance"
         },
         {
           "source": "E07",
-          "label": "verification / acceptance fails",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "verification / acceptance fails"
         },
         {
           "source": "E08",
-          "label": "regression / withdrawal",
-          "target": "SAFE"
+          "target": "SAFE",
+          "label": "regression / withdrawal"
         },
         {
           "source": "E08",
-          "label": "authorized observations",
-          "target": "E01"
+          "target": "E01",
+          "label": "authorized observations"
         },
         {
           "source": "SAFE",
-          "label": "new proposal",
-          "target": "E01"
+          "target": "E01",
+          "label": "new proposal"
         },
         {
           "source": "BLOCKED",
-          "label": "record and revise",
-          "target": "E01"
+          "target": "E01",
+          "label": "record and revise"
         }
       ]
     },
@@ -349,53 +349,53 @@
       "edges": [
         {
           "source": "PROPOSED",
-          "label": "digest / provenance",
-          "target": "QUARANTINED"
+          "target": "QUARANTINED",
+          "label": "digest / provenance"
         },
         {
           "source": "QUARANTINED",
-          "label": "sandbox + checks",
-          "target": "TESTED"
+          "target": "TESTED",
+          "label": "sandbox + checks"
         },
         {
           "source": "TESTED",
-          "label": "independent evidence",
-          "target": "REVIEWED"
+          "target": "REVIEWED",
+          "label": "independent evidence"
         },
         {
           "source": "REVIEWED",
-          "label": "meets criteria",
-          "target": "ELIGIBLE"
+          "target": "ELIGIBLE",
+          "label": "meets criteria"
         },
         {
           "source": "ELIGIBLE",
-          "label": "E01–E08 promotion; fresh grants",
-          "target": "ACTIVE"
+          "target": "ACTIVE",
+          "label": "E01–E08 promotion; fresh grants"
         },
         {
           "source": "ACTIVE",
-          "label": "expiry / dependency change",
-          "target": "STALE"
+          "target": "STALE",
+          "label": "expiry / dependency change"
         },
         {
           "source": "ACTIVE",
-          "label": "simplification",
-          "target": "RETIRED"
+          "target": "RETIRED",
+          "label": "simplification"
         },
         {
           "source": "ACTIVE",
-          "label": "withdrawal / unsafe",
-          "target": "REVOKED"
+          "target": "REVOKED",
+          "label": "withdrawal / unsafe"
         },
         {
           "source": "STALE",
-          "label": "revalidate",
-          "target": "QUARANTINED"
+          "target": "QUARANTINED",
+          "label": "revalidate"
         },
         {
           "source": "TESTED",
-          "label": "negative evidence",
-          "target": "REFUTED"
+          "target": "REFUTED",
+          "label": "negative evidence"
         }
       ]
     }

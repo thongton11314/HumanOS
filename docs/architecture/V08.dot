@@ -1,0 +1,30 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+E01 [label="E01 Observe",fillcolor="#F0F5FA"];
+E02 [label="E02 Hypothesize",fillcolor="#F0F5FA"];
+E03 [label="E03 Build isolated\ncandidate",fillcolor="#F0F5FA"];
+E04 [label="E04 Evaluate independent\ntests",fillcolor="#F0F5FA"];
+E05 [label="E05 Human review",fillcolor="#E7F2ED"];
+E06 [label="E06 Shadow / stage",fillcolor="#F0F5FA"];
+E07 [label="E07 Promote verified signed\nartifact",fillcolor="#F0F5FA"];
+E08 [label="E08 Monitor / revert",fillcolor="#F0F5FA"];
+BLOCKED [label="Blocked / record evidence",fillcolor="#FFF0E5"];
+SAFE [label="Disable / compatible\nrollback / forward fix",fillcolor="#F0F5FA"];
+E01 -> E02 [label="hypothesis"];
+E02 -> E03 [label="bounded experiment"];
+E03 -> E04 [label="artifact digest"];
+E04 -> E05 [label="all test gates pass"];
+E04 -> BLOCKED [label="fail / unknown"];
+E05 -> E06 [label="human approval"];
+E05 -> BLOCKED [label="reject / absent"];
+E06 -> E07 [label="stage + release gates\npass"];
+E06 -> BLOCKED [label="regression"];
+E07 -> E08 [label="verified client\nacceptance"];
+E07 -> BLOCKED [label="verification /\nacceptance fails"];
+E08 -> SAFE [label="regression /\nwithdrawal"];
+E08 -> E01 [label="authorized\nobservations"];
+SAFE -> E01 [label="new proposal"];
+BLOCKED -> E01 [label="record and revise"];
+}

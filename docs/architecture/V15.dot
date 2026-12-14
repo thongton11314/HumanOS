@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Human / assistive interface",fillcolor="#F0F5FA"];
+K [label="Digital authorization",fillcolor="#F0F5FA"];
+G [label="Isolated command gateway",fillcolor="#F0F5FA"];
+S [label="Independent local safety\ncontroller",fillcolor="#E7F2ED"];
+E [label="Environmental / operational\nlimits",fillcolor="#F0F5FA"];
+M [label="Actuator",fillcolor="#F0F5FA"];
+X [label="Device-specific safe state",fillcolor="#F0F5FA"];
+H -> K [label="intent"];
+K -> G [label="valid bounded command"];
+G -> S [label="freshness / sequence"];
+E -> S [label="safety inputs"];
+S -> M [label="all checks pass"];
+S -> X [label="unsafe / stale / lost\ncontrol"];
+}

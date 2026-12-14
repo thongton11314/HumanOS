@@ -1,6 +1,6 @@
 {
   "version": "3.2",
-  "status": "descriptive design projections; not runtime policy; extracted from published Mermaid",
+  "status": "descriptive design projections; not runtime policy",
   "graphs": [
     {
       "id": "V01",
@@ -68,48 +68,48 @@
       "edges": [
         {
           "source": "H",
-          "label": "human control",
-          "target": "K"
+          "target": "K",
+          "label": "human control"
         },
         {
           "source": "AI",
-          "label": "typed proposals",
-          "target": "K"
+          "target": "K",
+          "label": "typed proposals"
         },
         {
           "source": "K",
-          "label": "authorized read",
-          "target": "D"
+          "target": "D",
+          "label": "authorized read"
         },
         {
           "source": "K",
-          "label": "disclosure decision",
-          "target": "E"
+          "target": "E",
+          "label": "disclosure decision"
         },
         {
           "source": "E",
-          "label": "permitted context",
-          "target": "L"
+          "target": "L",
+          "label": "permitted context"
         },
         {
           "source": "K",
-          "label": "valid permit",
-          "target": "B"
+          "target": "B",
+          "label": "valid permit"
         },
         {
           "source": "B",
-          "label": "reviewed adapter",
-          "target": "S"
+          "target": "S",
+          "label": "reviewed adapter"
         },
         {
           "source": "D",
-          "label": "opt-in encrypted replicas / proofs",
-          "target": "N"
+          "target": "N",
+          "label": "opt-in encrypted replicas / proofs"
         },
         {
           "source": "U",
-          "label": "verified release",
-          "target": "AI"
+          "target": "AI",
+          "label": "verified release"
         }
       ]
     },
@@ -172,43 +172,43 @@
       "edges": [
         {
           "source": "H",
-          "label": "sets / revises",
-          "target": "T"
+          "target": "T",
+          "label": "sets / revises"
         },
         {
           "source": "H",
-          "label": "trusted control",
-          "target": "P"
+          "target": "P",
+          "label": "trusted control"
         },
         {
           "source": "C",
-          "label": "hard constraints",
-          "target": "K"
+          "target": "K",
+          "label": "hard constraints"
         },
         {
           "source": "T",
-          "label": "task context",
-          "target": "A"
+          "target": "A",
+          "label": "task context"
         },
         {
           "source": "A",
-          "label": "untrusted proposal",
-          "target": "K"
+          "target": "K",
+          "label": "untrusted proposal"
         },
         {
           "source": "P",
-          "label": "check authority",
-          "target": "K"
+          "target": "K",
+          "label": "check authority"
         },
         {
           "source": "K",
-          "label": "missing / prohibited",
-          "target": "D"
+          "target": "D",
+          "label": "missing / prohibited"
         },
         {
           "source": "K",
-          "label": "all gates satisfied",
-          "target": "Y"
+          "target": "Y",
+          "label": "all gates satisfied"
         }
       ]
     },
@@ -270,38 +270,38 @@
       "edges": [
         {
           "source": "W",
-          "label": "typed request only",
-          "target": "K"
+          "target": "K",
+          "label": "typed request only"
         },
         {
           "source": "K",
-          "label": "permitted operation",
-          "target": "V"
+          "target": "V",
+          "label": "permitted operation"
         },
         {
           "source": "V",
-          "label": "reviewed adapter / scoped access",
-          "target": "P"
+          "target": "P",
+          "label": "reviewed adapter / scoped access"
         },
         {
           "source": "C",
-          "label": "candidate artifact",
-          "target": "O"
+          "target": "O",
+          "label": "candidate artifact"
         },
         {
           "source": "O",
-          "label": "independent evidence",
-          "target": "R"
+          "target": "R",
+          "label": "independent evidence"
         },
         {
           "source": "R",
-          "label": "signed artifact",
-          "target": "X"
+          "target": "X",
+          "label": "signed artifact"
         },
         {
           "source": "X",
-          "label": "verified compatible update",
-          "target": "W"
+          "target": "W",
+          "label": "verified compatible update"
         }
       ]
     },
@@ -356,38 +356,38 @@
       "edges": [
         {
           "source": "S",
-          "label": "associated key lineage",
-          "target": "R"
+          "target": "R",
+          "label": "associated key lineage"
         },
         {
           "source": "R",
-          "label": "enrollment / rotation",
-          "target": "D"
+          "target": "D",
+          "label": "enrollment / rotation"
         },
         {
           "source": "D",
-          "label": "task delegation through kernel",
-          "target": "A"
+          "target": "A",
+          "label": "task delegation through kernel"
         },
         {
           "source": "S",
-          "label": "distinct derivative",
-          "target": "P"
+          "target": "P",
+          "label": "distinct derivative"
         },
         {
           "source": "D",
-          "label": "session / revision binding",
-          "target": "E"
+          "target": "E",
+          "label": "session / revision binding"
         },
         {
           "source": "R",
-          "label": "recovery enrollment",
-          "target": "Q"
+          "target": "Q",
+          "label": "recovery enrollment"
         },
         {
           "source": "Q",
-          "label": "fresh verified authority only",
-          "target": "E"
+          "target": "E",
+          "label": "fresh verified authority only"
         }
       ]
     },
@@ -450,48 +450,48 @@
       "edges": [
         {
           "source": "S",
-          "label": "import",
-          "target": "P"
+          "target": "P",
+          "label": "import"
         },
         {
           "source": "P",
-          "label": "validate",
-          "target": "R"
+          "target": "R",
+          "label": "validate"
         },
         {
           "source": "R",
-          "label": "derive with restrictions",
-          "target": "D"
+          "target": "D",
+          "label": "derive with restrictions"
         },
         {
           "source": "D",
-          "label": "scope check",
-          "target": "Q"
+          "target": "Q",
+          "label": "scope check"
         },
         {
           "source": "R",
-          "label": "inspect / correct / delete",
-          "target": "C"
+          "target": "C",
+          "label": "inspect / correct / delete"
         },
         {
           "source": "C",
-          "label": "dependency walk",
-          "target": "I"
+          "target": "I",
+          "label": "dependency walk"
         },
         {
           "source": "I",
-          "label": "delete / suppress reimport",
-          "target": "T"
+          "target": "T",
+          "label": "delete / suppress reimport"
         },
         {
           "source": "I",
-          "label": "rebuild allowed derivatives",
-          "target": "D"
+          "target": "D",
+          "label": "rebuild allowed derivatives"
         },
         {
           "source": "T",
-          "label": "disclose residual limits",
-          "target": "X"
+          "target": "X",
+          "label": "disclose residual limits"
         }
       ]
     },
@@ -552,58 +552,58 @@
       "edges": [
         {
           "source": "P",
-          "label": "evaluate",
-          "target": "S"
+          "target": "S",
+          "label": "evaluate"
         },
         {
           "source": "S",
-          "label": "pass",
-          "target": "R"
+          "target": "R",
+          "label": "pass"
         },
         {
           "source": "R",
-          "label": "pass",
-          "target": "B"
+          "target": "B",
+          "label": "pass"
         },
         {
           "source": "B",
-          "label": "pass",
-          "target": "A"
+          "target": "A",
+          "label": "pass"
         },
         {
           "source": "A",
-          "label": "valid approval if required",
-          "target": "C"
+          "target": "C",
+          "label": "valid approval if required"
         },
         {
           "source": "C",
-          "label": "persisted and current",
-          "target": "X"
+          "target": "X",
+          "label": "persisted and current"
         },
         {
           "source": "S",
-          "label": "fail",
-          "target": "D"
+          "target": "D",
+          "label": "fail"
         },
         {
           "source": "R",
-          "label": "fail",
-          "target": "D"
+          "target": "D",
+          "label": "fail"
         },
         {
           "source": "B",
-          "label": "fail",
-          "target": "D"
+          "target": "D",
+          "label": "fail"
         },
         {
           "source": "A",
-          "label": "missing / stale",
-          "target": "D"
+          "target": "D",
+          "label": "missing / stale"
         },
         {
           "source": "C",
-          "label": "race / persistence failure",
-          "target": "D"
+          "target": "D",
+          "label": "race / persistence failure"
         }
       ]
     },
@@ -678,83 +678,83 @@
       "edges": [
         {
           "source": "PROPOSED",
-          "label": "valid proposal",
-          "target": "AWAITING_APPROVAL"
+          "target": "AWAITING_APPROVAL",
+          "label": "valid proposal"
         },
         {
           "source": "PROPOSED",
-          "label": "hard deny",
-          "target": "DENIED"
+          "target": "DENIED",
+          "label": "hard deny"
         },
         {
           "source": "PROPOSED",
-          "label": "cancel",
-          "target": "CANCELLED"
+          "target": "CANCELLED",
+          "label": "cancel"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "valid exact approval",
-          "target": "AUTHORIZED"
+          "target": "AUTHORIZED",
+          "label": "valid exact approval"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "human rejects",
-          "target": "REJECTED"
+          "target": "REJECTED",
+          "label": "human rejects"
         },
         {
           "source": "AWAITING_APPROVAL",
-          "label": "approval deadline",
-          "target": "EXPIRED"
+          "target": "EXPIRED",
+          "label": "approval deadline"
         },
         {
           "source": "AUTHORIZED",
-          "label": "stale authorization",
-          "target": "EXPIRED"
+          "target": "EXPIRED",
+          "label": "stale authorization"
         },
         {
           "source": "AUTHORIZED",
-          "label": "pause / revoke before dispatch",
-          "target": "CANCELLED"
+          "target": "CANCELLED",
+          "label": "pause / revoke before dispatch"
         },
         {
           "source": "AUTHORIZED",
-          "label": "consume permit + persist intent",
-          "target": "DISPATCHING"
+          "target": "DISPATCHING",
+          "label": "consume permit + persist intent"
         },
         {
           "source": "DISPATCHING",
-          "label": "confirmed success",
-          "target": "SUCCEEDED"
+          "target": "SUCCEEDED",
+          "label": "confirmed success"
         },
         {
           "source": "DISPATCHING",
-          "label": "confirmed failure",
-          "target": "FAILED"
+          "target": "FAILED",
+          "label": "confirmed failure"
         },
         {
           "source": "DISPATCHING",
-          "label": "timeout / uncertain crash",
-          "target": "UNKNOWN"
+          "target": "UNKNOWN",
+          "label": "timeout / uncertain crash"
         },
         {
           "source": "UNKNOWN",
-          "label": "lookup / human inspection",
-          "target": "RECONCILIATION"
+          "target": "RECONCILIATION",
+          "label": "lookup / human inspection"
         },
         {
           "source": "RECONCILIATION",
-          "label": "confirmed success",
-          "target": "SUCCEEDED"
+          "target": "SUCCEEDED",
+          "label": "confirmed success"
         },
         {
           "source": "RECONCILIATION",
-          "label": "confirmed failure",
-          "target": "FAILED"
+          "target": "FAILED",
+          "label": "confirmed failure"
         },
         {
           "source": "RECONCILIATION",
-          "label": "still uncertain",
-          "target": "UNKNOWN"
+          "target": "UNKNOWN",
+          "label": "still uncertain"
         }
       ]
     },
@@ -819,78 +819,78 @@
       "edges": [
         {
           "source": "E01",
-          "label": "hypothesis",
-          "target": "E02"
+          "target": "E02",
+          "label": "hypothesis"
         },
         {
           "source": "E02",
-          "label": "bounded experiment",
-          "target": "E03"
+          "target": "E03",
+          "label": "bounded experiment"
         },
         {
           "source": "E03",
-          "label": "artifact digest",
-          "target": "E04"
+          "target": "E04",
+          "label": "artifact digest"
         },
         {
           "source": "E04",
-          "label": "all test gates pass",
-          "target": "E05"
+          "target": "E05",
+          "label": "all test gates pass"
         },
         {
           "source": "E04",
-          "label": "fail / unknown",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "fail / unknown"
         },
         {
           "source": "E05",
-          "label": "human approval",
-          "target": "E06"
+          "target": "E06",
+          "label": "human approval"
         },
         {
           "source": "E05",
-          "label": "reject / absent",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "reject / absent"
         },
         {
           "source": "E06",
-          "label": "stage + release gates pass",
-          "target": "E07"
+          "target": "E07",
+          "label": "stage + release gates pass"
         },
         {
           "source": "E06",
-          "label": "regression",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "regression"
         },
         {
           "source": "E07",
-          "label": "verified client acceptance",
-          "target": "E08"
+          "target": "E08",
+          "label": "verified client acceptance"
         },
         {
           "source": "E07",
-          "label": "verification / acceptance fails",
-          "target": "BLOCKED"
+          "target": "BLOCKED",
+          "label": "verification / acceptance fails"
         },
         {
           "source": "E08",
-          "label": "regression / withdrawal",
-          "target": "SAFE"
+          "target": "SAFE",
+          "label": "regression / withdrawal"
         },
         {
           "source": "E08",
-          "label": "authorized observations",
-          "target": "E01"
+          "target": "E01",
+          "label": "authorized observations"
         },
         {
           "source": "SAFE",
-          "label": "new proposal",
-          "target": "E01"
+          "target": "E01",
+          "label": "new proposal"
         },
         {
           "source": "BLOCKED",
-          "label": "record and revise",
-          "target": "E01"
+          "target": "E01",
+          "label": "record and revise"
         }
       ]
     },
@@ -954,53 +954,53 @@
       "edges": [
         {
           "source": "PROPOSED",
-          "label": "digest / provenance",
-          "target": "QUARANTINED"
+          "target": "QUARANTINED",
+          "label": "digest / provenance"
         },
         {
           "source": "QUARANTINED",
-          "label": "sandbox + checks",
-          "target": "TESTED"
+          "target": "TESTED",
+          "label": "sandbox + checks"
         },
         {
           "source": "TESTED",
-          "label": "independent evidence",
-          "target": "REVIEWED"
+          "target": "REVIEWED",
+          "label": "independent evidence"
         },
         {
           "source": "REVIEWED",
-          "label": "meets criteria",
-          "target": "ELIGIBLE"
+          "target": "ELIGIBLE",
+          "label": "meets criteria"
         },
         {
           "source": "ELIGIBLE",
-          "label": "E01–E08 promotion; fresh grants",
-          "target": "ACTIVE"
+          "target": "ACTIVE",
+          "label": "E01–E08 promotion; fresh grants"
         },
         {
           "source": "ACTIVE",
-          "label": "expiry / dependency change",
-          "target": "STALE"
+          "target": "STALE",
+          "label": "expiry / dependency change"
         },
         {
           "source": "ACTIVE",
-          "label": "simplification",
-          "target": "RETIRED"
+          "target": "RETIRED",
+          "label": "simplification"
         },
         {
           "source": "ACTIVE",
-          "label": "withdrawal / unsafe",
-          "target": "REVOKED"
+          "target": "REVOKED",
+          "label": "withdrawal / unsafe"
         },
         {
           "source": "STALE",
-          "label": "revalidate",
-          "target": "QUARANTINED"
+          "target": "QUARANTINED",
+          "label": "revalidate"
         },
         {
           "source": "TESTED",
-          "label": "negative evidence",
-          "target": "REFUTED"
+          "target": "REFUTED",
+          "label": "negative evidence"
         }
       ]
     },
@@ -1059,53 +1059,53 @@
       "edges": [
         {
           "source": "H",
-          "label": "user control",
-          "target": "P"
+          "target": "P",
+          "label": "user control"
         },
         {
           "source": "H",
-          "label": "review",
-          "target": "M"
+          "target": "M",
+          "label": "review"
         },
         {
           "source": "H",
-          "label": "review",
-          "target": "I"
+          "target": "I",
+          "label": "review"
         },
         {
           "source": "H",
-          "label": "explicit contribution consent",
-          "target": "C"
+          "target": "C",
+          "label": "explicit contribution consent"
         },
         {
           "source": "P",
-          "label": "authorized evidence only",
-          "target": "A"
+          "target": "A",
+          "label": "authorized evidence only"
         },
         {
           "source": "M",
-          "label": "validated artifacts",
-          "target": "A"
+          "target": "A",
+          "label": "validated artifacts"
         },
         {
           "source": "C",
-          "label": "quarantined contributions",
-          "target": "A"
+          "target": "A",
+          "label": "quarantined contributions"
         },
         {
           "source": "A",
-          "label": "revalidation",
-          "target": "M"
+          "target": "M",
+          "label": "revalidation"
         },
         {
           "source": "M",
-          "label": "candidate",
-          "target": "R"
+          "target": "R",
+          "label": "candidate"
         },
         {
           "source": "I",
-          "label": "candidate",
-          "target": "R"
+          "target": "R",
+          "label": "candidate"
         }
       ]
     },
@@ -1165,38 +1165,38 @@
       "edges": [
         {
           "source": "I",
-          "label": "records",
-          "target": "A"
+          "target": "A",
+          "label": "records"
         },
         {
           "source": "M",
-          "label": "records",
-          "target": "A"
+          "target": "A",
+          "label": "records"
         },
         {
           "source": "P",
-          "label": "templates only",
-          "target": "A"
+          "target": "A",
+          "label": "templates only"
         },
         {
           "source": "A",
-          "label": "encrypted portable archive",
-          "target": "R"
+          "target": "R",
+          "label": "encrypted portable archive"
         },
         {
           "source": "R",
-          "label": "explicit review only",
-          "target": "G"
+          "target": "G",
+          "label": "explicit review only"
         },
         {
           "source": "T",
-          "label": "future replication / sync",
-          "target": "A"
+          "target": "A",
+          "label": "future replication / sync"
         },
         {
           "source": "E",
-          "label": "future session identity",
-          "target": "I"
+          "target": "I",
+          "label": "future session identity"
         }
       ]
     },
@@ -1258,43 +1258,43 @@
       "edges": [
         {
           "source": "V",
-          "label": "exclude live authority",
-          "target": "A"
+          "target": "A",
+          "label": "exclude live authority"
         },
         {
           "source": "A",
-          "label": "verify manifest / keys",
-          "target": "R"
+          "target": "R",
+          "label": "verify manifest / keys"
         },
         {
           "source": "R",
-          "label": "restore atomically",
-          "target": "Q"
+          "target": "Q",
+          "label": "restore atomically"
         },
         {
           "source": "Q",
-          "label": "manual read",
-          "target": "N"
+          "target": "N",
+          "label": "manual read"
         },
         {
           "source": "Q",
-          "label": "check freshness / deletion",
-          "target": "W"
+          "target": "W",
+          "label": "check freshness / deletion"
         },
         {
           "source": "W",
-          "label": "before writes resume",
-          "target": "P"
+          "target": "P",
+          "label": "before writes resume"
         },
         {
           "source": "P",
-          "label": "fresh authority",
-          "target": "X"
+          "target": "X",
+          "label": "fresh authority"
         },
         {
           "source": "W",
-          "label": "unresolved / offline",
-          "target": "N"
+          "target": "N",
+          "label": "unresolved / offline"
         }
       ]
     },
@@ -1362,43 +1362,43 @@
       "edges": [
         {
           "source": "H",
-          "label": "local foundation",
-          "target": "V"
+          "target": "V",
+          "label": "local foundation"
         },
         {
           "source": "H",
-          "label": "separate opt-in",
-          "target": "C"
+          "target": "C",
+          "label": "separate opt-in"
         },
         {
           "source": "V",
-          "label": "opt-in ciphertext",
-          "target": "R"
+          "target": "R",
+          "label": "opt-in ciphertext"
         },
         {
           "source": "V",
-          "label": "salted checkpoint",
-          "target": "P"
+          "target": "P",
+          "label": "salted checkpoint"
         },
         {
           "source": "P",
-          "label": "optional verify",
-          "target": "I"
+          "target": "I",
+          "label": "optional verify"
         },
         {
           "source": "C",
-          "label": "current lease required",
-          "target": "B"
+          "target": "B",
+          "label": "current lease required"
         },
         {
           "source": "B",
-          "label": "scoped provider call",
-          "target": "S"
+          "target": "S",
+          "label": "scoped provider call"
         },
         {
           "source": "V",
-          "label": "network unavailable",
-          "target": "O"
+          "target": "O",
+          "label": "network unavailable"
         }
       ]
     },
@@ -1460,53 +1460,53 @@
       "edges": [
         {
           "source": "D",
-          "label": "review",
-          "target": "P"
+          "target": "P",
+          "label": "review"
         },
         {
           "source": "P",
-          "label": "eligible",
-          "target": "C"
+          "target": "C",
+          "label": "eligible"
         },
         {
           "source": "P",
-          "label": "fail",
-          "target": "R"
+          "target": "R",
+          "label": "fail"
         },
         {
           "source": "C",
-          "label": "consented",
-          "target": "S"
+          "target": "S",
+          "label": "consented"
         },
         {
           "source": "S",
-          "label": "import",
-          "target": "Q"
+          "target": "Q",
+          "label": "import"
         },
         {
           "source": "Q",
-          "label": "validate",
-          "target": "V"
+          "target": "V",
+          "label": "validate"
         },
         {
           "source": "V",
-          "label": "pass",
-          "target": "E"
+          "target": "E",
+          "label": "pass"
         },
         {
           "source": "V",
-          "label": "fail",
-          "target": "R"
+          "target": "R",
+          "label": "fail"
         },
         {
           "source": "E",
-          "label": "local E01–E08 gates",
-          "target": "A"
+          "target": "A",
+          "label": "local E01–E08 gates"
         },
         {
           "source": "E",
-          "label": "fail",
-          "target": "R"
+          "target": "R",
+          "label": "fail"
         }
       ]
     },
@@ -1558,33 +1558,33 @@
       "edges": [
         {
           "source": "H",
-          "label": "intent",
-          "target": "K"
+          "target": "K",
+          "label": "intent"
         },
         {
           "source": "K",
-          "label": "valid bounded command",
-          "target": "G"
+          "target": "G",
+          "label": "valid bounded command"
         },
         {
           "source": "G",
-          "label": "freshness / sequence",
-          "target": "S"
+          "target": "S",
+          "label": "freshness / sequence"
         },
         {
           "source": "E",
-          "label": "safety inputs",
-          "target": "S"
+          "target": "S",
+          "label": "safety inputs"
         },
         {
           "source": "S",
-          "label": "all checks pass",
-          "target": "M"
+          "target": "M",
+          "label": "all checks pass"
         },
         {
           "source": "S",
-          "label": "unsafe / stale / lost control",
-          "target": "X"
+          "target": "X",
+          "label": "unsafe / stale / lost control"
         }
       ]
     },
@@ -1644,38 +1644,38 @@
       "edges": [
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H0"
+          "target": "H0",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H1"
+          "target": "H1",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H2"
+          "target": "H2",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H3"
+          "target": "H3",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H4"
+          "target": "H4",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H5"
+          "target": "H5",
+          "label": "independent horizon"
         },
         {
           "source": "H",
-          "label": "independent horizon",
-          "target": "H6"
+          "target": "H6",
+          "label": "independent horizon"
         }
       ]
     },
@@ -1733,48 +1733,48 @@
       "edges": [
         {
           "source": "G0",
-          "label": "feasible controls",
-          "target": "G1"
+          "target": "G1",
+          "label": "feasible controls"
         },
         {
           "source": "G1",
-          "label": "applicable tests pass",
-          "target": "G2"
+          "target": "G2",
+          "label": "applicable tests pass"
         },
         {
           "source": "G2",
-          "label": "independent review + gates",
-          "target": "G3"
+          "target": "G3",
+          "label": "independent review + gates"
         },
         {
           "source": "G3",
-          "label": "value + separate F01–F05/F07 gates",
-          "target": "G4"
+          "target": "G4",
+          "label": "value + separate F01–F05/F07 gates"
         },
         {
           "source": "G0",
-          "label": "fail",
-          "target": "S"
+          "target": "S",
+          "label": "fail"
         },
         {
           "source": "G1",
-          "label": "fail",
-          "target": "S"
+          "target": "S",
+          "label": "fail"
         },
         {
           "source": "G2",
-          "label": "fail",
-          "target": "S"
+          "target": "S",
+          "label": "fail"
         },
         {
           "source": "G3",
-          "label": "fail",
-          "target": "S"
+          "target": "S",
+          "label": "fail"
         },
         {
           "source": "G0",
-          "label": "separate research track / approvals",
-          "target": "G5"
+          "target": "G5",
+          "label": "separate research track / approvals"
         }
       ]
     },
@@ -1834,38 +1834,38 @@
       "edges": [
         {
           "source": "C",
-          "label": "supports",
-          "target": "M"
+          "target": "M",
+          "label": "supports"
         },
         {
           "source": "A",
-          "label": "design decision",
-          "target": "M"
+          "target": "M",
+          "label": "design decision"
         },
         {
           "source": "R",
-          "label": "correction",
-          "target": "M"
+          "target": "M",
+          "label": "correction"
         },
         {
           "source": "M",
-          "label": "must preserve",
-          "target": "I"
+          "target": "I",
+          "label": "must preserve"
         },
         {
           "source": "M",
-          "label": "tested by",
-          "target": "T"
+          "target": "T",
+          "label": "tested by"
         },
         {
           "source": "T",
-          "label": "record result",
-          "target": "E"
+          "target": "E",
+          "label": "record result"
         },
         {
           "source": "E",
-          "label": "review before release",
-          "target": "G"
+          "target": "G",
+          "label": "review before release"
         }
       ]
     }

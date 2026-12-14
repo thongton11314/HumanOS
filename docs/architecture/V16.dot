@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+H [label="Voluntary human choice",fillcolor="#F0F5FA"];
+H0 [label="H0 Biological choice",fillcolor="#F0F5FA"];
+H1 [label="H1 Informational continuity",fillcolor="#F0F5FA"];
+H2 [label="H2 Cognitive augmentation",fillcolor="#F0F5FA"];
+H3 [label="H3 Multi-embodiment",fillcolor="#F0F5FA"];
+H4 [label="H4 Neural integration",fillcolor="#F0F5FA"];
+H5 [label="H5 Functional\nrepresentation",fillcolor="#F0F5FA"];
+H6 [label="H6 Phenomenal continuity\n(unproven)",fillcolor="#F0F5FA"];
+H -> H0 [label="independent horizon"];
+H -> H1 [label="independent horizon"];
+H -> H2 [label="independent horizon"];
+H -> H3 [label="independent horizon"];
+H -> H4 [label="independent horizon"];
+H -> H5 [label="independent horizon"];
+H -> H6 [label="independent horizon"];
+}

@@ -1,0 +1,21 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+G0 [label="G0 Feasibility",fillcolor="#F0F5FA"];
+G1 [label="G1 Synthetic sovereignty\ncore",fillcolor="#F0F5FA"];
+G2 [label="G2 Useful alpha",fillcolor="#F0F5FA"];
+G3 [label="G3 Reviewed beta / pilot",fillcolor="#F0F5FA"];
+G4 [label="G4 Portable expansion",fillcolor="#F0F5FA"];
+G5 [label="G5 Embodiment research",fillcolor="#F0F5FA"];
+S [label="Stop / narrow / revise",fillcolor="#F0F5FA"];
+G0 -> G1 [label="feasible controls"];
+G1 -> G2 [label="applicable tests pass"];
+G2 -> G3 [label="independent review +\ngates"];
+G3 -> G4 [label="value + separate\nF01–F05/F07 gates"];
+G0 -> S [label="fail"];
+G1 -> S [label="fail"];
+G2 -> S [label="fail"];
+G3 -> S [label="fail"];
+G0 -> G5 [label="separate research\ntrack / approvals"];
+}

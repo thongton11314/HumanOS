@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+C [label="C08 Self-determination",fillcolor="#F0F5FA"];
+M [label="M06 Kernel-mediated\noperations",fillcolor="#E7F2ED"];
+I [label="I01 No model-originated\nauthority",fillcolor="#F0F5FA"];
+A [label="ADR-04 Deterministic kernel",fillcolor="#E7F2ED"];
+R [label="CR-04 Runtime isolation",fillcolor="#F0F5FA"];
+T [label="T06 Adversarial tests",fillcolor="#F0F5FA"];
+E [label="Recorded evidence /\nresidual risk",fillcolor="#F0F5FA"];
+G [label="Applicable release gate",fillcolor="#F0F5FA"];
+C -> M [label="supports"];
+A -> M [label="design decision"];
+R -> M [label="correction"];
+M -> I [label="must preserve"];
+M -> T [label="tested by"];
+T -> E [label="record result"];
+E -> G [label="review before release"];
+}

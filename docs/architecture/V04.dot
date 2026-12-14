@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.12", nodesep="0.23", ranksep="0.38", splines=polyline, outputorder=edgesfirst, dpi=185];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#9AABBC", fontcolor="#152B42", fillcolor="#F0F5FA", penwidth=1.1, margin="0.14,0.09"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#567087", fontcolor="#334D64", arrowsize=0.65];
+S [label="Stable subject ID",fillcolor="#F0F5FA"];
+R [label="Recovery-protected root key",fillcolor="#F0F5FA"];
+D [label="Enrolled device key",fillcolor="#F0F5FA"];
+A [label="Scoped agent ID / grant",fillcolor="#F0F5FA"];
+P [label="Representation ID /\nprovenance",fillcolor="#F0F5FA"];
+E [label="Authority epoch / policy\nrevision",fillcolor="#F0F5FA"];
+Q [label="Restored device in\nquarantine",fillcolor="#FFF0E5"];
+S -> R [label="associated key lineage"];
+R -> D [label="enrollment / rotation"];
+D -> A [label="task delegation\nthrough kernel"];
+S -> P [label="distinct derivative"];
+D -> E [label="session / revision\nbinding"];
+R -> Q [label="recovery enrollment"];
+Q -> E [label="fresh verified\nauthority only"];
+}
